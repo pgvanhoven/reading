@@ -36,7 +36,7 @@ Copy any file in `_books` and name the copy `2027-01-short-title.txt`: the year,
 | `surname` | Only for names that file under more than the last word, such as `García Márquez`. |
 | `articles` | Each has a `title`, `author` and `date`, and a `link`, a `reader` id or both. The id is the last part of the address when the article is open in Reader. |
 
-New books find their own place on the shelf. The places chosen by hand are at the top of `assets/reading.js`.
+New books find their own place on the shelf. The places chosen by hand are at the top of `assets/reading.js`: an author’s books stand together, and books on one subject stand near each other. `CLAUDE.md` has the rules for adding and shelving books, which Claude reads when it works on this repository.
 
 ## Settings
 

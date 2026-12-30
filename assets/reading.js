@@ -3,55 +3,60 @@
 // and the passage editor are additions.
 
 // Where each book stands: [file name without its number, thickness, height].
-// A title read twice stands twice, and the earlier copy goes by its full file
-// name. Measurements use a 108 × 96 bay, in spine widths and heights rather
-// than pixels. Groups share an angle so leaning books touch. Books that are
-// not listed here are given a place automatically.
+// An author’s books stand together, and books on one subject stand near each
+// other where that doesn’t split up an author. A title read twice stands
+// twice, and the earlier copy goes by its full file name. Measurements use a
+// 108 × 96 bay, in spine widths and heights rather than pixels. Groups share
+// an angle so leaning books touch. Books that are not listed here are given a
+// place automatically.
 const bays = [
+  // Wittgenstein with Bouwsma and Wittgensteinian ethics, other philosophy, politics
   [
-    { books:[['mimesis',15,89],['the-wandering-scholars',11,84],['the-great-chain-of-being',11,87]] },
-    { angle:-24, books:[['on-the-iliad',7,78],['the-poem-of-force',7,81]] }
+    { books:[['culture-and-value',8,82],['blue-and-brown-books',8,82],['remarks-foundations-mathematics',12,88],['the-duty-of-genius',15,86],['wittgenstein-memoir',7,80],['philosophical-essays',8,83],['toward-a-new-sensibility',9,86],['moral-practices',7,86],['interventions-in-ethics',10,89],['ethics-and-action',9,87]] }
   ],
   [
-    { angle:20, books:[['calculation-of-volume-1',8,81]] },
-    { books:[['music-against-the-night',10,88],['stoner',9,81],['toward-a-new-sensibility',9,86]] }
+    { books:[['meaning-and-saying',10,86],['dont-sleep',10,93]] },
+    { angle:-24, books:[['radical-hope',8,84]] }
+  ],
+  [
+    { angle:22, books:[['right-to-oblivion',9,85]] },
+    { books:[['liberalism-as-a-way-of-life',10,85],['all-the-kingdoms-of-the-world',10,90],['common-good-constitutionalism',9,87]] }
+  ],
+  // Philologists and the history of ideas, Pierce Brown, the Greeks
+  [
+    { books:[['mimesis',15,89],['the-great-chain-of-being',11,87]] },
+    { angle:-23, books:[['language-of-the-third-reich',10,85]] }
   ],
   [
     { stack:true, align:'end', books:[['dark-age',15,94],['iron-gold',14,93],['morning-star',13,93],['golden-son',12,92],['red-rising',11,92]] }
   ],
   [
-    { stack:true, books:[['strength-of-the-few',15,93],['will-of-the-many',15,91],['the-secret-history',14,85],['the-wapshot-chronicle',10,81],['metamorphosis',8,74]] }
+    { books:[['shame-and-necessity',9,88],['oedipus-rex',6,78]] },
+    { angle:-24, books:[['on-the-iliad',7,78],['the-poem-of-force',7,81]] }
+  ],
+  // Islington and Simmons, Gass and Williams, American novels
+  [
+    { stack:true, books:[['strength-of-the-few',15,93],['will-of-the-many',15,91],['fall-of-hyperion',13,76],['hyperion',13,75]] }
   ],
   [
     { books:[['the-tunnel',15,91],['heart-of-the-heart',9,84],['omensetters-luck',10,79]] },
-    { angle:-24, books:[['right-to-oblivion',9,85],['glass-irony-and-god',8,81]] }
+    { angle:-24, books:[['2025-01-stoner',9,81],['stoner',9,81]] }
   ],
   [
-    { angle:23, books:[['philosophical-essays',8,83]] },
-    { books:[['culture-and-value',8,82],['blue-and-brown-books',8,82],['remarks-foundations-mathematics',12,88],['the-duty-of-genius',15,86],['wittgenstein-memoir',7,80]] }
+    { angle:27, books:[['train-dreams',7,76]] },
+    { books:[['lonesome-dove',15,78],['the-wapshot-chronicle',10,81],['the-secret-history',14,85]] }
+  ],
+  // Later novels in English, novels in translation, poetry
+  [
+    { books:[['the-last-samurai',13,87],['remains-of-the-day',9,79],['music-against-the-night',10,88]] },
+    { angle:-26, books:[['transcription',7,82]] }
   ],
   [
-    { books:[['lonesome-dove',15,74],['hyperion',13,75],['fall-of-hyperion',13,75]] },
-    { angle:-31, books:[['train-dreams',7,76]] }
+    { stack:true, align:'end', books:[['my-struggle-1',12,84],['if-on-a-winters-night',9,82],['calculation-of-volume-1',8,81],['by-night-in-chile',7,80],['metamorphosis',8,74]] }
   ],
   [
-    { stack:true, align:'end', books:[['the-last-samurai',13,87],['my-struggle-1',12,84],['remains-of-the-day',9,79],['oedipus-rex',6,78]] }
-  ],
-  [
-    { books:[['all-the-kingdoms-of-the-world',10,90],['common-good-constitutionalism',9,87],['liberalism-as-a-way-of-life',10,85]] },
-    { angle:-27, books:[['transcription',7,82]] }
-  ],
-  [
-    { books:[['language-of-the-third-reich',10,85],['2025-01-stoner',9,81],['letters-to-a-young-poet',6,80]] },
-    { angle:-22, books:[['collected-poems',8,84]] }
-  ],
-  [
-    { angle:22, books:[['radical-hope',8,84]] },
-    { books:[['moral-practices',7,86],['shame-and-necessity',9,88],['interventions-in-ethics',10,89],['ethics-and-action',9,87]] }
-  ],
-  [
-    { books:[['if-on-a-winters-night',9,82],['dont-sleep',10,93],['meaning-and-saying',10,86]] },
-    { angle:-29, books:[['by-night-in-chile',7,80]] }
+    { books:[['the-wandering-scholars',11,84],['collected-poems',8,84],['glass-irony-and-god',8,81]] },
+    { angle:-22, books:[['letters-to-a-young-poet',6,80]] }
   ]
 ];
 

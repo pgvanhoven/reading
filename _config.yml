@@ -17,3 +17,4 @@ collections:
     output: false
 exclude:
   - README.md
+  - CLAUDE.md
