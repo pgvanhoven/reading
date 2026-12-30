@@ -2,6 +2,7 @@
 title: "The Dragon Reborn"
 author: "Robert Jordan"
 year: 2025
+reread: true
 link: https://www.goodreads.com/book/show/618158-the-dragon-reborn
 cover: dragon-reborn.webp
 pages: 596

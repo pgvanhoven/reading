@@ -2,6 +2,7 @@
 title: "Lord of Chaos"
 author: "Robert Jordan"
 year: 2025
+reread: true
 link: https://www.goodreads.com/book/show/893762-lord-of-chaos
 cover: lord-of-chaos.webp
 pages: 716

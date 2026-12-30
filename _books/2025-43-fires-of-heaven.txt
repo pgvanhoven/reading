@@ -2,6 +2,7 @@
 title: "The Fires of Heaven"
 author: "Robert Jordan"
 year: 2025
+reread: true
 link: https://www.goodreads.com/book/show/700769-the-fires-of-heaven
 cover: fires-of-heaven.webp
 pages: 704

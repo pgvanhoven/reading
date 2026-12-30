@@ -2,6 +2,7 @@
 title: "New Spring"
 author: "Robert Jordan"
 year: 2025
+reread: true
 link: https://www.goodreads.com/book/show/1001544-new-spring
 cover: new-spring.webp
 pages: 334
