@@ -1,6 +1,6 @@
 // The shelf, its spines and the way the page behaves are Nicole Fitzgerald’s
-// design, adapted from https://ninkle.github.io/reading. The related articles
-// and the passage editor are additions.
+// design, adapted from https://ninkle.github.io/reading. The related articles,
+// the passage editor and the class books are additions.
 
 // Where each book stands: [file name without its number, thickness, height].
 // An author’s books stand together, and books on one subject stand near each
@@ -8,8 +8,8 @@
 // twice, and the earlier copy goes by its full file name. Measurements use a
 // 108 × 96 bay, in spine widths and heights rather than pixels. Groups share
 // an angle so leaning books touch. Books that are not listed here are given a
-// place automatically.
-const bays = [
+// place automatically, and so is everything if a bay is too full.
+const places = [
   // Wittgenstein with Bouwsma and Wittgensteinian ethics, other philosophy, politics
   [
     { books:[['culture-and-value',8,82],['blue-and-brown-books',8,82],['remarks-foundations-mathematics',12,88],['the-duty-of-genius',15,86],['wittgenstein-memoir',7,80],['philosophical-essays',8,83],['toward-a-new-sensibility',9,86],['moral-practices',7,86],['interventions-in-ethics',10,89],['ethics-and-action',9,87]] }
@@ -73,7 +73,7 @@ const hash = text => [...text].reduce((n,c)=>(Math.imul(n,31)+c.codePointAt(0))>
 const cloths = ['#6b6f5e','#8a5a44','#44546a','#a08a5b','#5d4a56'];
 
 const records = Array.from(catalog.children, item => {
-  const {id, year, color, ink, cover, pages, aspect, surname, reread} = item.dataset;
+  const {id, year, color, ink, cover, pages, aspect, surname, reread, class:course} = item.dataset;
   const link = item.querySelector('a');
   const seed = hash(id);
   return {
@@ -83,6 +83,7 @@ const records = Array.from(catalog.children, item => {
     color: /^#[\da-f]{6}$/i.test(color) ? color : cloths[seed%cloths.length],
     pages: Number(pages), aspect: Number(aspect),
     reread: reread !== undefined,
+    forClass: course !== undefined,
     title: link.textContent, href: link.getAttribute('href') && link.href,
     author: item.querySelector('span').textContent,
     quote: item.querySelector('blockquote')?.textContent || '',
@@ -95,9 +96,16 @@ const years = [...new Set(records.map(book => book.year))].reverse();
 const named = name => records.find(book => book.id===name) || records.findLast(book => book.slug===name);
 let selected = '', current, available, pinned = false, byAuthor = false, editing = false;
 
+// There is one bookcase for everything, one for class books and one for the
+// rest. The last two only matter once some books, but not all, are for class.
+const bookcases = new Map([['','All books'],['class','Class books'],['home','Home books']]);
+const mixed = new Set(records.map(book => book.forClass)).size>1;
+let bookcase, bays;
+const holds = (name,book) => !name || book.forClass===(name==='class');
+
+const lead = credit => credit.replace(/^Edited by /,'').split(' and ')[0];
 function sortName(credit) {
-  const first = credit.replace(/^Edited by /,'').split(' and ')[0];
-  return records.find(book => book.surname && book.author===credit)?.surname || first.split(' ').at(-1);
+  return records.find(book => book.surname && book.author===credit)?.surname || lead(credit).split(' ').at(-1);
 }
 
 function authorIndex(books) {
@@ -177,6 +185,8 @@ function spine(book, w, h) {
   const accent = pale ? ['#b84429','#345e68','#1c2021'][seed%3] : '#f6edcf';
   const pattern = Math.floor(rand()*11);
   const mid = w/2;
+  // The lettering of a class book leaves room for its sticker.
+  const foot = book.forClass ? h-12 : h;
   const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns,'svg');
   svg.setAttribute('viewBox','0 0 '+w+' '+h);
@@ -201,30 +211,30 @@ function spine(book, w, h) {
     band(0,h,color);
     draw('image',{href:book.image,x:0,y:0,width:w,height:h,opacity:.48,preserveAspectRatio:'xMinYMid slice'});
     const size = Math.min(w*.64,5.2);
-    const credit = Math.min(h*.24, Math.max(10,surname.length*2.1));
-    line(main,4,mid,size,h-credit-14,'Georgia',book.ink,true);
-    line(surname.toUpperCase(),h-credit-6,mid,Math.min(3.5,w*.44),credit,'Arial',book.ink,true);
-    band(h-3,.45,book.ink);
+    const credit = Math.min(foot*.24, Math.max(10,surname.length*2.1));
+    line(main,4,mid,size,foot-credit-14,'Georgia',book.ink,true);
+    line(surname.toUpperCase(),foot-credit-6,mid,Math.min(3.5,w*.44),credit,'Arial',book.ink,true);
+    band(foot-3,.45,book.ink);
     return svg;
   }
   const font = ['Georgia','Arial','Times New Roman','Helvetica Neue','Baskerville','Arial'][Math.floor(rand()*6)];
   const label = rand()>.5 ? main.toUpperCase() : main;
   const scale = Math.min(w*.66, 3.9+rand()*2.8);
-  let start = 4+rand()*4, end = h-11;
+  let start = 4+rand()*4, end = foot-11;
   if (pattern===1 || pattern===7) {
     const tall = pattern===1;
-    const offset = tall ? 0 : h*.65;
-    const length = tall ? 15 : h*.22;
+    const offset = tall ? 0 : foot*.65;
+    const length = tall ? 15 : foot*.22;
     if (tall) start = length+3; else end = offset-2;
     if (book.image) {
       draw('image',{href:book.image, x:0,y:offset,width:w,height:length,preserveAspectRatio:'xMidYMid slice'});
     }
   } else if (pattern===2) {
     band(3,.45,ink); band(4,.25,ink);
-    band(h-11,.5,ink); band(h-10,.25,ink);
-    start = 8; end = h-14;
+    band(foot-11,.5,ink); band(foot-10,.25,ink);
+    start = 8; end = foot-14;
   } else if (pattern===4 || pattern===9) {
-    const y = h*(.77+.09*rand());
+    const y = foot*(.77+.09*rand());
     band(y,7,pale?'#bb482b':'#f4d88c');
     band(y+7,.55,ink);
     line(surname.toUpperCase(),y+.6,mid,2.3,5.8,'Arial',pale?'#fff':'#271f11');
@@ -246,14 +256,14 @@ function spine(book, w, h) {
     line(label,start+offset,mid,scale,length-offset,font,ink,rand()>.57);
   }
   // Small, varied printer's marks and the occasional unprinted spine.
-  const y = h-4.5-rand()*2;
+  const y = foot-4.5-rand()*2;
   if (pattern%4===1) {
     draw('circle',{cx:mid,cy:y,r:Math.min(1.75,w/4),stroke:ink,'stroke-width':.42,fill:'none'});
     line('P',y-.95,mid,2.4,2,'Georgia',ink,true);
   } else if (pattern%4===2) {
     for (let i=-1;i<=1;i++) draw('rect',{x:mid+i-.25,y:y-1.6,width:.55,height:2.8+rand(),fill:ink});
   } else if (pattern%4===3) {
-    line(['NY','folio','press','books','ÉD.'][seed%5],h-8,mid,2.45,6,'Arial',ink,true);
+    line(['NY','folio','press','books','ÉD.'][seed%5],foot-8,mid,2.45,6,'Arial',ink,true);
   }
   return svg;
 }
@@ -267,11 +277,11 @@ function place(bay, [book,w,h], x, bottom, angle, exposed) {
   const yaw = exposed ? 3+rand()*4 : .3+rand()*1.6;
   button.style.cssText = 'left:'+x/108*100+'%;bottom:'+bottom/96*100+'%;width:'+w/108*100+
     '%;height:'+h/96*100+'%;transform:rotate('+angle+'deg);--cloth:'+book.color+
-    ';--depth:'+(h*(book.aspect || .635)/(columns*1.08))+'cqw;--delay:'+(book.seed%7)*19+'ms;--turn:-'+yaw+'deg;'+
+    ';--depth:'+h*(book.aspect || .635)/3.24+'cqw;--delay:'+(book.seed%7)*19+'ms;--turn:-'+yaw+'deg;'+
     '--bend:'+(3+rand()*15)+'%;--shine:'+(rand()*.12+.03)+';--wear:'+(rand()*.23+.06);
   // Express movement in each spine's local coordinates. Viewport changes
   // should resize the pose without starting another transform transition.
-  const offset = (dx,dy) => (-100*dx*reach/w)+'%, '+(-100*dy*reach/h)+'%';
+  const offset = (dx,dy) => (-100*dx/w)+'%, '+(-100*dy/h)+'%';
   // Pulled out, a standing book keeps its feet on the board and one in a pile
   // slides along the book beneath it.
   button.style.setProperty('--pulled', angle===90 ? offset(0,1.78) : offset(1.94,-.5));
@@ -279,6 +289,11 @@ function place(bay, [book,w,h], x, bottom, angle, exposed) {
   button.innerHTML = '<span class="volume"><span class="side"></span><span class="pages"></span><span class="binding"></span></span>';
   const binding = button.querySelector('.binding');
   binding.append(spine(book,w,h));
+  if (book.forClass && !bookcase) {
+    const sticker = document.createElement('span');
+    sticker.className = 'sticker';
+    binding.append(sticker);
+  }
   if (book.image) {
     const art = 'url("'+new URL(book.image, document.baseURI).href+'")';
     button.querySelector('.side').style.backgroundImage = art;
@@ -309,45 +324,55 @@ function bindBook(button, book) {
   });
 }
 
-// Rotation is around the lower left corner. Add the rise of the opposite
-// corner and project each neighbour along the same tilt to keep them touching.
-function fill(groups,index) {
-  const bay = document.createElement('div');
-  bay.className = 'bay';
-  bay.classList.toggle('top', index<columns);
-  bay.classList.toggle('bottom', index>=bays.length-columns);
-  bay.classList.toggle('left', index%columns===0);
-  bay.classList.toggle('second', index%columns===1);
-  shelf.append(bay);
-  const rand = randomSource(182*index+71);
+// Stand books side by side and return how far they reach. Rotation is around
+// the lower left corner. Add the rise of the opposite corner and project each
+// neighbour along the same tilt to keep them touching.
+function along(groups, stand=()=>{}) {
   let x = 2.65;
-  for (const group of groups) {
-    const {books,angle=0,align,stack} = group;
-    if (stack) {
-      let y = 2.5;
-      const base = align==='end' ? 102-Math.max(...books.map(b=>b[2])) : 3;
-      for (const [n,tuple] of books.entries()) {
-        place(bay,tuple,base+rand()*3,y+tuple[1],90,false);
-        tuple[0].button.style.setProperty('--layer',books.length-n);
-        tuple[0].button.style.setProperty('--tip',n ? '-5deg' : '0deg');
-        y += tuple[1]+.28;
-      }
-      continue;
-    }
+  for (const {books,angle=0} of groups) {
     const sin = Math.sin(Math.abs(angle)*Math.PI/180);
     const cos = Math.cos(angle*Math.PI/180);
     if (angle<0) x += sin*books[0][2];
-    for (const [n,tuple] of books.entries()) {
-      const tilt = angle || (rand()-.5)*.64;
-      const rise = Math.max(0,Math.sin(tilt*Math.PI/180)*tuple[1]);
-      place(bay,tuple,x,2.35+rise+rand()*.65,tilt,n===books.length-1 && x+tuple[1]<98 && angle<=0);
+    for (const tuple of books) {
+      stand(tuple,x,angle,tuple===books.at(-1) && x+tuple[1]<98 && angle<=0);
       x += (tuple[1]+.42)/cos;
     }
     if (angle>0) x += sin*books.at(-1)[2] - sin*sin*books.at(-1)[1]/cos - .4;
   }
+  return x;
+}
+
+// A bay holds either books side by side or a single pile.
+function fill(groups,index) {
+  const bay = document.createElement('div');
+  bay.className = 'bay';
+  bay.classList.toggle('top', index<3);
+  bay.classList.toggle('bottom', index>=bays.length-3);
+  bay.classList.toggle('left', index%3===0);
+  bay.classList.toggle('second', index%3===1);
+  shelf.append(bay);
+  const rand = randomSource(182*index+71);
+  if (!groups[0]?.stack) {
+    along(groups, (tuple,x,angle,exposed) => {
+      const tilt = angle || (rand()-.5)*.64;
+      const rise = Math.max(0,Math.sin(tilt*Math.PI/180)*tuple[1]);
+      place(bay,tuple,x,2.35+rise+rand()*.65,tilt,exposed);
+    });
+    return;
+  }
+  const {books,align} = groups[0];
+  const base = align==='end' ? 102-Math.max(...books.map(b=>b[2])) : 3;
+  let y = 2.5;
+  for (const [n,tuple] of books.entries()) {
+    place(bay,tuple,base+rand()*3,y+tuple[1],90,false);
+    tuple[0].button.style.setProperty('--layer',books.length-n);
+    tuple[0].button.style.setProperty('--tip',n ? '-5deg' : '0deg');
+    y += tuple[1]+.28;
+  }
 }
 
 // Static monochrome grain at twice the largest shelf width.
+const grain = film();
 function film() {
   const layer = document.createElement('canvas');
   layer.className = 'grain';
@@ -362,7 +387,7 @@ function film() {
     pixels.data[i+3] = 255;
   }
   ctx.putImageData(pixels,0,0);
-  shelf.append(layer);
+  return layer;
 }
 
 // A passage is plain text. A blank line starts a paragraph, line breaks are
@@ -392,6 +417,7 @@ function show(book, inspect=true) {
   $('#title').textContent = book.title;
   if (book.href) $('#title').href = book.href; else $('#title').removeAttribute('href');
   $('#author').textContent = book.author;
+  $('#class').hidden = !book.forClass;
   $('.jacket').replaceChildren(jacket(book));
   $('#position').textContent = book.year+(book.reread ? ', reread' : '')+'  ·  '+(available.indexOf(book)+1)+' / '+available.length;
   showNotes();
@@ -409,20 +435,29 @@ function showNotes(message='') {
   $('#status').textContent = message;
 }
 
+// The address says which bookcase and which year are on show.
 function filter(preferred) {
-  const year = location.hash.slice(1);
+  const url = new URL(location.href);
+  const asked = url.searchParams.get('shelf');
+  const name = mixed && bookcases.has(asked) ? asked : '';
+  if (name!==bookcase) build(name);
+  const held = records.filter(book => holds(bookcase,book));
+  const read = new Set(held.map(book => book.year));
   if (byAuthor) window.scrollTo(0,0);
-  selected = years.includes(year) ? year : '';
+  selected = years.find(year => read.has(year) && new URL('#'+year,url).hash===url.hash) || '';
   pinned = false;
   details.classList.remove('open');
-  available = records.filter(b=>!selected||b.year===selected);
-  shelf.setAttribute('aria-label', !selected ? 'All books' : /^\d+$/.test(selected) ? 'Books read in '+selected : selected+' books');
-  for (const b of records) {
+  available = held.filter(b=>!selected||b.year===selected);
+  const kind = bookcase ? bookcases.get(bookcase) : selected ? 'Books' : 'All books';
+  shelf.setAttribute('aria-label', kind+(!selected ? '' : /^\d+$/.test(selected) ? ' read in '+selected : ', '+selected));
+  for (const b of held) {
     b.button.disabled = !!selected && b.year!==selected;
     b.button.classList.toggle('out', !!selected && !b.button.disabled);
   }
   for (const btn of document.querySelectorAll('nav button')) {
-    btn.setAttribute('aria-pressed',btn.value===selected);
+    const year = btn.parentNode.id==='years';
+    btn.disabled = year && !!btn.value && !read.has(btn.value);
+    btn.setAttribute('aria-pressed',btn.value===(year ? selected : bookcase));
   }
   if (byAuthor) available = authorIndex(available);
   const initial = byAuthor ? available.find(b=>b.quote) || available[0]
@@ -449,71 +484,132 @@ function bookSize(book) {
   return [width,height];
 }
 
-// Keep the arrangement above and pack later readings in order, so that a new
-// arrival never moves an earlier one within its bay. They top up the piles
-// first, then open new bays: a row with a leaning end, a pile, a full row.
-function shelveBooks() {
+const pileHeight = books => books.reduce((n,[,w])=>n+w+.28,0);
+const fits = bay => !bay.length || (bay[0].stack ? pileHeight(bay[0].books)<=89 : along(bay)<=100);
+
+// The whole collection stands where the table puts it. A book that is not in
+// the table goes next to its author, or on top of a pile if it is that author's
+// first. If that overfills a bay, all of them are shared out afresh in order.
+function everything() {
   const waiting = new Set(records);
-  for (const group of bays.flat()) {
-    group.books = group.books.flatMap(([slug,w,h]) => {
-      const book = named(slug);
+  const shelves = places.map(groups => groups.map(group => ({...group,
+    books: group.books.flatMap(([name,w,h]) => {
+      const book = named(name);
       waiting.delete(book);
       return book ? [[book,w,h]] : [];
-    });
-  }
-  bays.forEach((groups,i) => bays[i] = groups.filter(group => group.books.length));
-  const piles = bays.flat().filter(group => group.stack);
-  const width = (group,gap=.42) => group.books.reduce((n,b)=>n+b[1]+gap,0);
-  let row, lean, opened = 0;
+    })
+  })).filter(group => group.books.length));
   for (const book of waiting) {
-    const [w,h] = bookSize(book);
-    const pile = piles.sort((a,b)=>width(a,.28)-width(b,.28))[0];
-    if (pile && width(pile,.28)+w<89) { pile.books.push([book,w,h]); continue; }
-    if (row && width(row)+w<(lean ? 58 : 100)) { row.books.push([book,w,h]); continue; }
-    if (lean && width(lean)+w<18) {
-      if (!lean.books.length) bays.at(-1).push(lean);
-      lean.books.push([book,w,h]);
-      continue;
+    const tuple = [book,...bookSize(book)];
+    const kin = ([other]) => lead(other.author)===lead(book.author);
+    const group = shelves.flat().findLast(group => group.books.some(kin));
+    const [pile] = shelves.flat().filter(group => group.stack).sort((a,b)=>pileHeight(a.books)-pileHeight(b.books));
+    if (group) group.books.splice(group.books.findLastIndex(kin)+1,0,tuple);
+    else if (pile && pileHeight([...pile.books,tuple])<=89) pile.books.push(tuple);
+    else shelves.push([{books:[tuple]}]);
+  }
+  return shelves.length===places.length && shelves.every(fits) ? shelves
+    : pack(shelves.flat().flatMap(group => group.books));
+}
+
+// Share books out over as many rows as they need, in the order given, without
+// parting an author's books. Each row is meant to have a pile and books leaning
+// both ways, and what a bay holds decides whether it can.
+function pack(books) {
+  const total = books.reduce((n,[,w])=>n+w+.42,0);
+  const count = 3*Math.max(1,Math.ceil(total/186));
+  const settled = new Map();
+  // The best way to fill the bays so far, by the number of books it takes.
+  let best = [{cost:0,shelves:[]}];
+  for (let i=0; i<count; i++) {
+    const plan = ['right','pile','left'][(i%3+2*Math.floor(i/3))%3];
+    const share = total/count*(plan==='pile' ? 1.2 : .9);
+    const next = [];
+    best.forEach(({cost,shelves},start) => {
+      const parted = start && start<books.length && lead(books[start-1][0].author)===lead(books[start][0].author);
+      for (let end=start, width=0; end<=books.length && width<=97; width+=books[end++]?.[1]+.42) {
+        // Only the last bays may stay empty.
+        if (end===start && start<books.length) continue;
+        const key = plan+start+'-'+end;
+        if (!settled.has(key)) settled.set(key,settle(books.slice(start,end),plan,width));
+        const [groups,flaw] = settled.get(key);
+        const sum = cost+(width/share-1)**2+flaw+(parted ? 4 : 0);
+        if (!next[end] || sum<next[end].cost) next[end] = {cost:sum,shelves:[...shelves,groups]};
+      }
+    });
+    best = next;
+  }
+  return best[books.length].shelves;
+}
+
+// Arrange a bay as planned, or as near to it as its books allow, and say how
+// far that falls short.
+function settle(books, plan, width) {
+  if (!books.length) return [[],0];
+  if (plan==='pile' && books.length>2 && pileHeight(books)<=89) {
+    // The largest go at the bottom, with each author's books kept together.
+    const sized = [...books].sort((a,b)=>b[2]-a[2] || b[1]-a[1]);
+    const rank = ([book]) => sized.findIndex(([other]) => lead(other.author)===lead(book.author));
+    return [[{stack:true,align:books[0][0].seed%2 ? 'end' : '',books:[...sized].sort((a,b)=>rank(a)-rank(b))}],0];
+  }
+  const planned = lean(books,plan==='left');
+  if (planned) return [planned,plan==='pile' ? .3 : 0];
+  const other = lean(books,plan!=='left');
+  return other ? [other,.1] : [[{books}],width>75 ? .1 : .4];
+}
+
+// Lean one or two thin books against the others, at the end of the bay or its
+// start. A book on its own leans on the side of the bookcase.
+function lean(books, atStart) {
+  for (const n of books.length>4 ? [2,1] : [1]) {
+    const loose = atStart ? books.slice(0,n) : books.slice(-n);
+    const upright = atStart ? books.slice(n) : books.slice(0,-n);
+    if (atStart && !upright.length || loose.some(([,w]) => w>10)) continue;
+    // The tilt has to bring the top of the book below the top of its support.
+    const [tip,support] = atStart ? [loose.at(-1),upright[0]] : [loose[0],upright.at(-1)];
+    const least = support ? Math.acos(Math.min(1,support[2]/tip[2]))*180/Math.PI+1 : 13;
+    for (let angle=Math.max(20+tip[0].seed%7,least); angle>=Math.max(13,least); angle--) {
+      const groups = atStart ? [{angle,books:loose},{books:upright}]
+                             : [{books:upright},{angle:-angle,books:loose}].filter(group => group.books.length);
+      if (along(groups)<=100) return groups;
     }
-    const plan = opened++%3;
-    const group = {books:[[book,w,h]], stack:plan===1};
-    bays.push([group]);
-    if (plan===1) piles.push(group);
-    row = plan===1 ? null : group;
-    lean = plan===0 ? {angle:-19,books:[]} : null;
   }
 }
-shelveBooks();
-// The case is two bays wide at first and three from the ninth bay on, and gains
-// a row at a time.
-const columns = bays.length>8 ? 3 : 2;
-const rows = Math.max(4, Math.ceil(bays.length/columns));
-while (bays.length<columns*rows) bays.push([]);
-// Books are larger on two columns than on her three. This keeps their movement
-// the same size as hers in relation to the case.
-const reach = columns/3;
-shelf.style.cssText = '--columns:'+columns+';--rows:'+rows+';--reach:'+reach+';aspect-ratio:'+columns*108+' / '+rows*96;
-bays.forEach(fill);
-film();
+
+const whole = everything();
+function build(name) {
+  bookcase = name;
+  bays = name ? pack(whole.flat().flatMap(group => group.books).filter(([book]) => holds(name,book))) : [...whole];
+  while (bays.length%3) bays.push([]);
+  shelf.replaceChildren();
+  shelf.style.cssText = '--rows:'+bays.length/3+';aspect-ratio:324 / '+bays.length*32;
+  bays.forEach(fill);
+  shelf.append(grain);
+}
 
 mobile.addEventListener('change', () => {
   details.classList.remove('open');
   releasePin();
 });
-for (const year of ['',...years]) {
+function choice(nav, value, label, change) {
   const btn = document.createElement('button');
-  btn.textContent = year||'All years';
-  btn.value = year;
+  btn.textContent = label;
+  btn.value = value;
   btn.onclick = () => {
-    if (year===selected) return;
+    if (btn.getAttribute('aria-pressed')==='true') return;
     const url = new URL(location.href);
     url.searchParams.delete('book');
-    url.hash = year;
+    change(url);
     history.pushState(null,'',url);
     filter();
   };
-  $('nav').append(btn);
+  nav.append(btn);
 }
+for (const year of ['',...years]) choice($('#years'), year, year||'All years', url => url.hash = year);
+if (mixed) for (const [name,label] of bookcases) choice($('#bookcases'), name, label, url => {
+  if (name) url.searchParams.set('shelf',name); else url.searchParams.delete('shelf');
+  if (!records.some(book => holds(name,book) && book.year===selected)) url.hash = '';
+});
 window.addEventListener('popstate',()=>filter());
 // Clicking holds the passage while the pointer crosses other books on its way to the margin.
 function releasePin() {

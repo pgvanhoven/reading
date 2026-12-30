@@ -24,7 +24,8 @@
     <header>
       {% if site.name and site.home %}<a class="back" href="{{ site.home | escape }}">← {{ site.name | escape }}</a>{% else %}<span class="back">{{ site.name | escape }}</span>{% endif %}
       <h1>Reading</h1>
-      <nav aria-label="Filter by reading year"></nav>
+      <nav id="years" aria-label="Filter by reading year"></nav>
+      <nav id="bookcases" aria-label="Choose a bookcase"></nav>
       <button id="mode" hidden>By author</button>
     </header>
     <section id="shelf" aria-label="Bookshelf" hidden></section>
@@ -36,6 +37,7 @@
         <div class="byline" aria-live="polite">
           <h2><a id="title"></a></h2>
           <p id="author"></p>
+          <p id="class"><span class="sticker"></span>Read for class</p>
         </div>
       </div>
       <div class="browse">
@@ -66,7 +68,7 @@
     <ol id="catalog" aria-label="Reading list">
       {%- for book in books %}{% if book.title %}
       {%- capture id %}{{ book.path | split: "/" | last | split: ".txt" | first }}{% endcapture %}
-      <li data-id="{{ id }}" data-year="{{ book.year }}" data-cover="{{ book.cover }}" data-color="{{ book.color }}" data-pages="{{ book.pages }}" data-aspect="{{ book.aspect }}"{% if book.ink %} data-ink="{{ book.ink }}"{% endif %}{% if book.reread %} data-reread{% endif %}{% if book.surname %} data-surname="{{ book.surname | escape }}"{% endif %}>
+      <li data-id="{{ id }}" data-year="{{ book.year }}" data-cover="{{ book.cover }}" data-color="{{ book.color }}" data-pages="{{ book.pages }}" data-aspect="{{ book.aspect }}"{% if book.ink %} data-ink="{{ book.ink }}"{% endif %}{% if book.reread %} data-reread{% endif %}{% if book.class %} data-class{% endif %}{% if book.surname %} data-surname="{{ book.surname | escape }}"{% endif %}>
         <a href="{{ book.link | escape }}">{{ book.title | escape }}</a>
         <span>{{ book.author | escape }}</span>
         {%- assign passage = book.content | strip %}

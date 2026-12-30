@@ -21,11 +21,11 @@ Either way it is plain text. A blank line starts a new paragraph, line breaks ar
 
 ## Adding a book
 
-Copy any file in `_books` and name the copy `2027-01-short-title.txt`: the year, its place in that year’s reading, and a short title of your own. Then change what’s inside:
+Copy any file in `_books` and name the copy `2027-01-short-title.txt`: the year, its place in that year’s reading, and a short title of your own. Start the short title with a letter, because GitHub can mistake a number there for a date and then won’t build the page. Then change what’s inside:
 
 | Field | |
 | --- | --- |
-| `title`, `author`, `year` | The only ones you need. |
+| `title`, `author`, `year` | The only ones you need. The year can be words instead, such as `Pre-2025`. Books with the same words share a tab. |
 | `link` | Where the title leads. |
 | `cover` | The name of an image in `assets/covers`, about 500 pixels tall. |
 | `pages` | Sets how thick the spine is. |
@@ -33,10 +33,15 @@ Copy any file in `_books` and name the copy `2027-01-short-title.txt`: the year,
 | `color` | The spine, as `"#80775f"`. Keep the quotation marks. |
 | `ink` | Optional. Runs the cover art onto the spine, with lettering in this colour. |
 | `reread` | `true` for a book you’ve read before. |
+| `class` | `true` for a book you read for class. |
 | `surname` | Only for names that file under more than the last word, such as `García Márquez`. |
 | `articles` | Each has a `title`, `author` and `date`, and a `link`, a `reader` id or both. The id is the last part of the address when the article is open in Reader. |
 
-New books find their own place on the shelf. The places chosen by hand are at the top of `assets/reading.js`: an author’s books stand together, and books on one subject stand near each other. `CLAUDE.md` has the rules for adding and shelving books, which Claude reads when it works on this repository.
+A new book finds its own place on the shelf, beside others by its author if there are any. The places chosen by hand are at the top of `assets/reading.js`: an author’s books stand together, and books on one subject stand near each other. `CLAUDE.md` has the rules for adding and shelving books, which Claude reads when it works on this repository.
+
+## Class books
+
+A book with `class: true` has a sticker on its spine and says “Read for class” when it’s selected. Once at least one book has it, you can switch between all books, class books and home books. The class and home bookcases arrange themselves.
 
 ## Settings
 
