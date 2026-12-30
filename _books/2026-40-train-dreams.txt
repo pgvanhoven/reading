@@ -20,3 +20,5 @@ articles:
     reader: 01kf40zxbhs2h9zn7pxt38q9sj
 # The passage goes below the dashes, as plain text.
 ---
+
+Over on Second Street, the Methodist congregation was singing. The town of Bonners made no other sound. Grainier still went to services some rare times, when a trip to town coincided. People spoke nicely to him there, people recognized him from the days when he'd attended almost regularly with Gladys, but he generally regretted going. He very often wept in church. Living up the Moyea with plenty of small chores to distract him, he forgot he was a sad man. When the hymns began, he remembered.
