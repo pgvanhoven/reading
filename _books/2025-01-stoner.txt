@@ -1,0 +1,22 @@
+---
+title: "Stoner"
+author: "John Williams"
+year: 2025
+link: https://www.goodreads.com/book/show/166997.Stoner
+cover: stoner.webp
+pages: 278
+aspect: 0.624
+color: "#80775f"
+articles:
+  - title: "The Greatest American Novel You’ve Never Heard Of"
+    author: "Tim Kreider"
+    date: "20 October 2013"
+    link: https://www.newyorker.com/books/page-turner/the-greatest-american-novel-youve-never-heard-of
+    reader: 01k21n6qmsnqxn78qw6e28akc8
+  - title: "Book Notes: Stoner (1965)"
+    author: "T. Greer"
+    date: "20 June 2025"
+    link: https://scholars-stage.org/book-notes-stoner-1965/
+    reader: 01kzsbyeb1dhsc7ekfza1tyb90
+# The passage goes below the dashes, as plain text.
+---

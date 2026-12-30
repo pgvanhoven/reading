@@ -1,0 +1,22 @@
+---
+title: "Liberalism as a Way of Life"
+author: "Alexandre Lefebvre"
+year: 2025
+link: https://www.goodreads.com/book/show/199727328-liberalism-as-a-way-of-life
+cover: liberalism-as-a-way-of-life.webp
+pages: 304
+aspect: 0.644
+color: "#9dd4c6"
+articles:
+  - title: "From Statecraft to Soulcraft"
+    author: "Alexandre Lefebvre"
+    date: "4 March 2025"
+    link: https://www.noemamag.com/from-statecraft-to-soulcraft/
+    reader: 01jnhgs85yxeets62mfced41jb
+  - title: "Liberalism and the Good Life"
+    author: "Alexandre Lefebvre"
+    date: "August 2022"
+    link: https://doi.org/10.3366/jspp.2022.0023
+    reader: 01hkx4j9n779nazc2cw81gnmje
+# The passage goes below the dashes, as plain text.
+---

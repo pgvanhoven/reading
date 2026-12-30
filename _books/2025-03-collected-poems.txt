@@ -1,0 +1,11 @@
+---
+title: "Collected Poems"
+author: "Philip Larkin"
+year: 2025
+link: https://www.goodreads.com/book/show/111879.Collected_Poems
+cover: collected-poems.webp
+pages: 218
+aspect: 0.666
+color: "#33302f"
+# The passage goes below the dashes, as plain text.
+---

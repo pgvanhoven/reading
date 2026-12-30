@@ -1,0 +1,18 @@
+---
+title: "The Last Samurai"
+author: "Helen DeWitt"
+year: 2025
+link: https://www.goodreads.com/book/show/26889853-the-last-samurai
+cover: the-last-samurai.webp
+pages: 484
+aspect: 0.65
+color: "#6f717a"
+ink: "#ffffff"
+articles:
+  - title: "Publishing Can Break Your Heart"
+    author: "Christian Lorentzen"
+    date: "13 July 2016"
+    link: https://www.vulture.com/2016/07/helen-dewitt-last-samurai-new-edition.html
+    reader: 01kbp28ksbeyw80013g45ttxyv
+# The passage goes below the dashes, as plain text.
+---

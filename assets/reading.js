@@ -3,39 +3,55 @@
 // and the passage editor are additions.
 
 // Where each book stands: [file name without its number, thickness, height].
-// Measurements use a 108 × 96 bay, in spine widths and heights rather than
-// pixels. Groups share an angle so leaning books touch. Books that are not
-// listed here are given a place automatically.
+// A title read twice stands twice, and the earlier copy goes by its full file
+// name. Measurements use a 108 × 96 bay, in spine widths and heights rather
+// than pixels. Groups share an angle so leaning books touch. Books that are
+// not listed here are given a place automatically.
 const bays = [
   [
-    { books:[['mimesis',15,89],['letters-to-a-young-poet',6,80],['language-of-the-third-reich',10,85],['remarks-foundations-mathematics',12,88]] },
-    { angle:-24, books:[['on-the-iliad',7,78],['by-night-in-chile',7,80]] }
+    { books:[['mimesis',15,89],['the-wandering-scholars',11,84],['the-great-chain-of-being',11,87]] },
+    { angle:-24, books:[['on-the-iliad',7,78],['the-poem-of-force',7,81]] }
+  ],
+  [
+    { angle:20, books:[['calculation-of-volume-1',8,81]] },
+    { books:[['music-against-the-night',10,88],['stoner',9,81],['toward-a-new-sensibility',9,86]] }
   ],
   [
     { stack:true, align:'end', books:[['dark-age',15,94],['iron-gold',14,93],['morning-star',13,93],['golden-son',12,92],['red-rising',11,92]] }
   ],
   [
-    { angle:23, books:[['philosophical-essays',8,83]] },
-    { books:[['culture-and-value',8,82],['blue-and-brown-books',8,82],['moral-practices',7,86],['interventions-in-ethics',10,89],['ethics-and-action',9,87]] }
+    { stack:true, books:[['strength-of-the-few',15,93],['will-of-the-many',15,91],['the-secret-history',14,85],['the-wapshot-chronicle',10,81],['metamorphosis',8,74]] }
   ],
   [
     { books:[['the-tunnel',15,91],['heart-of-the-heart',9,84],['omensetters-luck',10,79]] },
     { angle:-24, books:[['right-to-oblivion',9,85],['glass-irony-and-god',8,81]] }
   ],
   [
-    { stack:true, books:[['strength-of-the-few',15,93],['will-of-the-many',15,91],['my-struggle-1',12,84],['remains-of-the-day',9,79],['metamorphosis',8,74]] }
-  ],
-  [
-    { books:[['wittgenstein-memoir',7,80],['if-on-a-winters-night',9,82],['dont-sleep',10,93]] },
-    { angle:-27, books:[['radical-hope',8,84],['transcription',7,82]] }
+    { angle:23, books:[['philosophical-essays',8,83]] },
+    { books:[['culture-and-value',8,82],['blue-and-brown-books',8,82],['remarks-foundations-mathematics',12,88],['the-duty-of-genius',15,86],['wittgenstein-memoir',7,80]] }
   ],
   [
     { books:[['lonesome-dove',15,74],['hyperion',13,75],['fall-of-hyperion',13,75]] },
     { angle:-31, books:[['train-dreams',7,76]] }
   ],
   [
-    { angle:20, books:[['calculation-of-volume-1',8,81]] },
-    { books:[['meaning-and-saying',10,86],['music-against-the-night',10,88],['stoner',9,81],['toward-a-new-sensibility',9,86]] }
+    { stack:true, align:'end', books:[['the-last-samurai',13,87],['my-struggle-1',12,84],['remains-of-the-day',9,79],['oedipus-rex',6,78]] }
+  ],
+  [
+    { books:[['all-the-kingdoms-of-the-world',10,90],['common-good-constitutionalism',9,87],['liberalism-as-a-way-of-life',10,85]] },
+    { angle:-27, books:[['transcription',7,82]] }
+  ],
+  [
+    { books:[['language-of-the-third-reich',10,85],['2025-01-stoner',9,81],['letters-to-a-young-poet',6,80]] },
+    { angle:-22, books:[['collected-poems',8,84]] }
+  ],
+  [
+    { angle:22, books:[['radical-hope',8,84]] },
+    { books:[['moral-practices',7,86],['shame-and-necessity',9,88],['interventions-in-ethics',10,89],['ethics-and-action',9,87]] }
+  ],
+  [
+    { books:[['if-on-a-winters-night',9,82],['dont-sleep',10,93],['meaning-and-saying',10,86]] },
+    { angle:-29, books:[['by-night-in-chile',7,80]] }
   ]
 ];
 
@@ -69,7 +85,9 @@ const records = Array.from(catalog.children, item => {
     image: cover && 'assets/covers/'+cover
   };
 }).reverse();
-const years = [...new Set(records.map(book => book.year))].sort((a,b)=>b-a);
+const years = [...new Set(records.map(book => book.year))].reverse();
+// The book with this file name, or the latest reading if only the title is given.
+const named = name => records.find(book => book.id===name) || records.findLast(book => book.slug===name);
 let selected = '', current, available, pinned = false, byAuthor = false, editing = false;
 
 function sortName(credit) {
@@ -393,7 +411,7 @@ function filter(preferred) {
   pinned = false;
   details.classList.remove('open');
   available = records.filter(b=>!selected||b.year===selected);
-  shelf.setAttribute('aria-label', selected ? 'Books read in '+selected : 'All books');
+  shelf.setAttribute('aria-label', !selected ? 'All books' : /^\d+$/.test(selected) ? 'Books read in '+selected : selected+' books');
   for (const b of records) {
     b.button.disabled = !!selected && b.year!==selected;
     b.button.classList.toggle('out', !!selected && !b.button.disabled);
@@ -433,7 +451,7 @@ function shelveBooks() {
   const waiting = new Set(records);
   for (const group of bays.flat()) {
     group.books = group.books.flatMap(([slug,w,h]) => {
-      const book = [...waiting].find(book => book.slug===slug);
+      const book = named(slug);
       waiting.delete(book);
       return book ? [[book,w,h]] : [];
     });
@@ -461,9 +479,10 @@ function shelveBooks() {
   }
 }
 shelveBooks();
-// The case keeps its outer shape: two bays by four at first, then three by six.
+// The case is two bays wide at first and three from the ninth bay on, and gains
+// a row at a time.
 const columns = bays.length>8 ? 3 : 2;
-const rows = Math.max(columns*2, Math.ceil(bays.length/columns));
+const rows = Math.max(4, Math.ceil(bays.length/columns));
 while (bays.length<columns*rows) bays.push([]);
 // Books are larger on two columns than on her three. This keeps their movement
 // the same size as hers in relation to the case.
@@ -683,8 +702,7 @@ form.onsubmit = async e => {
   }
 };
 
-const requested = new URLSearchParams(location.search).get('book');
-const preferred = records.find(book => [book.id,book.slug].includes(requested));
+const preferred = named(new URLSearchParams(location.search).get('book'));
 filter(preferred);
 if (preferred && preferred===current) {
   current.button.classList.add('inspecting');

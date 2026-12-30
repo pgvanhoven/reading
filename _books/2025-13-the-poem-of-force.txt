@@ -1,0 +1,17 @@
+---
+title: "The Iliad, or the Poem of Force"
+author: "Simone Weil"
+year: 2025
+link: https://www.goodreads.com/book/show/245169.The_Iliad_or_The_Poem_of_Force
+cover: the-poem-of-force.webp
+pages: 130
+aspect: 0.645
+color: "#516a96"
+articles:
+  - title: "The Iliad, or The Poem of Force"
+    author: "Simone Weil"
+    date: "1945"
+    link: https://theanarchistlibrary.org/library/simone-weil-the-iliad
+    reader: 01jgf7ebh81np95z2rdk2rtpw0
+# The passage goes below the dashes, as plain text.
+---

@@ -1,0 +1,11 @@
+---
+title: "Shame and Necessity"
+author: "Bernard Williams"
+year: 2025
+link: https://www.goodreads.com/book/show/5596.Shame_and_Necessity
+cover: shame-and-necessity.webp
+pages: 254
+aspect: 0.652
+color: "#a22a19"
+# The passage goes below the dashes, as plain text.
+---

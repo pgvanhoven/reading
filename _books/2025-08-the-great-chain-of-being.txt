@@ -1,0 +1,11 @@
+---
+title: "The Great Chain of Being"
+author: "Arthur O. Lovejoy"
+year: 2025
+link: https://www.goodreads.com/book/show/1162710.The_Great_Chain_of_Being
+cover: the-great-chain-of-being.webp
+pages: 382
+aspect: 0.656
+color: "#efefec"
+# The passage goes below the dashes, as plain text.
+---

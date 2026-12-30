@@ -1,0 +1,11 @@
+---
+title: "The Wandering Scholars"
+author: "Helen Waddell"
+year: 2025
+link: https://www.goodreads.com/book/show/1571385.The_Wandering_Scholars_of_the_Middle_Ages
+cover: the-wandering-scholars.webp
+pages: 364
+aspect: 0.613
+color: "#f2edb4"
+# The passage goes below the dashes, as plain text.
+---

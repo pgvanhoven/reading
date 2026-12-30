@@ -1,0 +1,17 @@
+---
+title: "All the Kingdoms of the World"
+author: "Kevin Vallier"
+year: 2025
+link: https://www.goodreads.com/book/show/136240060-all-the-kingdoms-of-the-world
+cover: all-the-kingdoms-of-the-world.webp
+pages: 320
+aspect: 0.658
+color: "#3f5878"
+articles:
+  - title: "Another Kingdom Is Possible: A Review of Kevin Vallier’s All the Kingdoms of the World"
+    author: "Matt McManus"
+    date: "14 May 2024"
+    link: https://christiansocialism.com/2024/05/14/another-kingdom-is-possible-a-review-of-kevin-valliers-all-the-kingdoms-of-the-world/
+    reader: 01hxyrm6g0ybz5hhp28mxp1rah
+# The passage goes below the dashes, as plain text.
+---

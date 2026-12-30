@@ -1,0 +1,11 @@
+---
+title: "Ludwig Wittgenstein: The Duty of Genius"
+author: "Ray Monk"
+year: 2025
+link: https://www.goodreads.com/book/show/12079.Ludwig_Wittgenstein
+cover: the-duty-of-genius.webp
+pages: 654
+aspect: 0.64
+color: "#8d5b47"
+# The passage goes below the dashes, as plain text.
+---

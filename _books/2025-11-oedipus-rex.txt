@@ -1,0 +1,11 @@
+---
+title: "Oedipus Rex"
+author: "Sophocles"
+year: 2025
+link: https://www.goodreads.com/book/show/534078.Oedipus_Rex
+cover: oedipus-rex.webp
+pages: 74
+aspect: 0.626
+color: "#4e6a3c"
+# The passage goes below the dashes, as plain text.
+---

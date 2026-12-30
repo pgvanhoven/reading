@@ -1,0 +1,22 @@
+---
+title: "Common Good Constitutionalism"
+author: "Adrian Vermeule"
+year: 2025
+link: https://www.goodreads.com/book/show/59201472-common-good-constitutionalism
+cover: common-good-constitutionalism.webp
+pages: 270
+aspect: 0.638
+color: "#231f20"
+articles:
+  - title: "Politics by Other Means: The Jurisprudence of “Common Good Constitutionalism”"
+    author: "Brian Leiter"
+    date: "October 2023"
+    link: https://chicagounbound.uchicago.edu/uclrev/vol90/iss6/3/
+    reader: 01jwfsr6ddhzks9ne6wmrestqy
+  - title: "Common Good Constitutionalism and Common Good Originalism: A Convergence?"
+    author: "Josh Hammer"
+    date: "2023"
+    link: https://journals.law.harvard.edu/jlpp/volume-46/
+    reader: 01jvnswpvx2jcpkvdtmv79vr1n
+# The passage goes below the dashes, as plain text.
+---
