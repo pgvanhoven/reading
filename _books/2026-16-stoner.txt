@@ -21,3 +21,5 @@ articles:
     reader: 01kzsbyeb1dhsc7ekfza1tyb90
 # The passage goes below the dashes, as plain text.
 ---
+
+"When in their papers they began to show hints of imagination and the revelation of a tentative love, he was encouraged to do what he had never been taught to do. The love of literature, of language, of the mystery of the mind and heart showing themselves in the minute, strange, and unexpected combinations of letters and words, in the blackest and coldest print—the love which he had hidden as if it were illicit or dangerous, he began to display, tentatively at first, and then boldly, and then proudly."
