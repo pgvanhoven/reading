@@ -1,0 +1,11 @@
+---
+title: "Morning Star"
+author: "Pierce Brown"
+year: 2026
+link: https://www.goodreads.com/book/show/18966806-morning-star
+cover: morning-star.webp
+pages: 524
+aspect: 0.6547
+color: "#121b38"
+# The passage goes below the dashes, as plain text.
+---

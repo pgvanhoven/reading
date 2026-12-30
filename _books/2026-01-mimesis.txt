@@ -1,0 +1,11 @@
+---
+title: "Mimesis"
+author: "Erich Auerbach"
+year: 2026
+link: https://www.goodreads.com/book/show/80795.Mimesis
+cover: mimesis.webp
+pages: 616
+aspect: 0.6589
+color: "#5f7066"
+# The passage goes below the dashes, as plain text.
+---

@@ -1,0 +1,17 @@
+---
+title: "Meaning and Saying"
+author: "Frank B. Ebersole"
+year: 2026
+link: https://www.goodreads.com/book/show/7133628-meaning-and-saying
+cover: meaning-and-saying.webp
+pages: 322
+aspect: 0.6463
+color: "#d9b397"
+articles:
+  - title: "Saying What You Know"
+    author: "Frank B. Ebersole"
+    date: "July 2000"
+    link: https://doi.org/10.1111/1467-9205.00124
+    reader: 01kh9w6tm77pce0814nv1ecymd
+# The passage goes below the dashes, as plain text.
+---

@@ -1,0 +1,12 @@
+---
+title: "The Remains of the Day"
+author: "Kazuo Ishiguro"
+year: 2026
+reread: true
+link: https://www.goodreads.com/book/show/28921.The_Remains_of_the_Day
+cover: remains-of-the-day.webp
+pages: 258
+aspect: 0.636
+color: "#8cc7b4"
+# The passage goes below the dashes, as plain text.
+---

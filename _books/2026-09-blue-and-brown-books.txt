@@ -1,0 +1,21 @@
+---
+title: "The Blue and Brown Books"
+author: "Ludwig Wittgenstein"
+year: 2026
+link: https://www.goodreads.com/book/show/12081.The_Blue_and_Brown_Books
+cover: blue-and-brown-books.webp
+pages: 208
+aspect: 0.664
+color: "#101116"
+articles:
+  - title: "The Blue Book"
+    author: "O. K. Bouwsma"
+    date: "16 March 1961"
+    link: https://doi.org/10.2307/2023409
+    reader: 01k86g8dasbfr1xphthx7j30gh
+  - title: "The Puzzle of the Hammer Paragraph: Preliminary Reflections"
+    author: "Gregory Carroll"
+    date: "5 May 2020"
+    reader: 01m2pfsssmn1bgarx8w74eps0e
+# The passage goes below the dashes, as plain text.
+---

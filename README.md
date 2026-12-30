@@ -1,1 +1,47 @@
-# reading
+# Reading
+
+A bookshelf page with one file per book. GitHub Pages builds it from the files in this repository.
+
+## Putting it online
+
+1. Put these files and folders at the top level of a GitHub repository. If you call it `reading`, the address will be `https://your-username.github.io/reading/`. On a free account the repository has to be public.
+2. In the repository, go to Settings → Pages. Under “Build and deployment”, choose “Deploy from a branch”, then `main` and `/ (root)`, and save. The page appears after a minute or two.
+
+The page asks search engines not to list it, but anyone who has the address can open it.
+
+## Adding a passage
+
+**On the page.** Click a book, choose “Add a passage”, paste it in and save. The first time, the page asks for a GitHub access token and links to the form for making one. Limit the token to this repository. It is kept in that browser only, and lasts a year. To cut a browser off, delete the token on GitHub under Settings → Developer settings. Visitors see the button too, but can’t save without a token.
+
+The browser you saved from shows the passage straight away, and the public page follows in a minute or two. GitHub rebuilds a site about ten times an hour, so after a long run of saves the public page can lag.
+
+**In the file.** Each book has a file in `_books`. The passage goes at the end, under the second row of dashes.
+
+Either way it is plain text. A blank line starts a new paragraph, line breaks are kept, and `*asterisks*` give italics.
+
+## Adding a book
+
+Copy any file in `_books` and name the copy `2027-01-short-title.txt`: the year, its place in that year’s reading, and a short title of your own. Then change what’s inside:
+
+| Field | |
+| --- | --- |
+| `title`, `author`, `year` | The only ones you need. |
+| `link` | Where the title leads. |
+| `cover` | The name of an image in `assets/covers`, about 500 pixels tall. |
+| `pages` | Sets how thick the spine is. |
+| `aspect` | The cover’s width divided by its height. |
+| `color` | The spine, as `"#80775f"`. Keep the quotation marks. |
+| `ink` | Optional. Runs the cover art onto the spine, with lettering in this colour. |
+| `reread` | `true` for a book you’ve read before. |
+| `surname` | Only for names that file under more than the last word, such as `García Márquez`. |
+| `articles` | Each has a `title`, `author` and `date`, and a `link`, a `reader` id or both. The id is the last part of the address when the article is open in Reader. |
+
+New books find their own place on the shelf. The arrangement of the first 41 is at the top of `assets/reading.js`.
+
+## Settings
+
+`_config.yml` holds the name in the top left corner, the page it links to, and whether related articles open in Reader or at their source.
+
+## Credits
+
+The design is Nicole Fitzgerald’s, and the shelf code is adapted from [her reading page](https://ninkle.github.io/reading). Her typeface is Acceptera, from [Feliciano Type](https://felicianotype.com/typefaces/acceptera/), which needs a licence. This page uses [Inter](https://rsms.me/inter/) in its place, and the top of `assets/reading.css` says how to switch.

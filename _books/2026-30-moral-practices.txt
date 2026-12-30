@@ -1,0 +1,11 @@
+---
+title: "Moral Practices"
+author: "D. Z. Phillips and H. O. Mounce"
+year: 2026
+link: https://www.goodreads.com/book/show/1803637.Moral_practices_
+cover: moral-practices.webp
+pages: 135
+aspect: 0.652
+color: "#0e6a8d"
+# The passage goes below the dashes, as plain text.
+---

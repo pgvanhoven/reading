@@ -1,0 +1,11 @@
+---
+title: "Red Rising"
+author: "Pierce Brown"
+year: 2026
+link: https://www.goodreads.com/book/show/15839976-red-rising
+cover: red-rising.webp
+pages: 382
+aspect: 0.6547
+color: "#a23a37"
+# The passage goes below the dashes, as plain text.
+---

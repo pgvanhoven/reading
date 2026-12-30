@@ -1,0 +1,22 @@
+---
+title: "Train Dreams"
+author: "Denis Johnson"
+year: 2026
+link: https://www.goodreads.com/book/show/12991188-train-dreams
+cover: train-dreams.webp
+pages: 116
+aspect: 0.632
+color: "#f3ecdf"
+articles:
+  - title: "Denis Johnson’s Beautiful, Haunting “Train Dreams”"
+    author: "Anthony Wallace"
+    date: "15 October 2011"
+    link: https://artsfuse.org/42610/fuse-book-review-denis-johnsons-beautiful-haunting-train-dreams/
+    reader: 01mak8f491skc3efw7n2bd7qcm
+  - title: "Staying Put"
+    author: "Nina Tarpley"
+    date: "8 January 2026"
+    link: https://www.frontporchrepublic.com/2026/01/staying-put/
+    reader: 01kf40zxbhs2h9zn7pxt38q9sj
+# The passage goes below the dashes, as plain text.
+---

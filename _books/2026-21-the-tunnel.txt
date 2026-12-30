@@ -1,0 +1,72 @@
+---
+title: "The Tunnel"
+author: "William H. Gass"
+year: 2026
+link: https://www.goodreads.com/book/show/156182.The_Tunnel
+cover: the-tunnel.webp
+pages: 652
+aspect: 0.646
+color: "#1b1911"
+articles:
+  - title: "A Conversation with William Gass"
+    author: "Thomas LeClair"
+    date: "Autumn 1978"
+    link: https://www.jstor.org/stable/25303849
+    reader: 01ky44qkdkhm0zf1yxqyv2zr0d
+  - title: "Gass Attack"
+    author: "James Wolcott"
+    date: "February 1995"
+    link: https://newcriterion.com/article/gass-attack/
+    reader: 01m31036sstjbnwpcg88vk24wa
+  - title: "In the Dark Chambers of the Soul"
+    author: "Michael Dirda"
+    date: "12 March 1995"
+    link: https://www.washingtonpost.com/archive/entertainment/books/1995/03/12/in-the-dark-chambers-of-the-soul/45e4fde4-9432-47a5-a97b-c97ea7fa8b9f/
+    reader: 01ky44k3brzqa7jhcex7q6h9d5
+  - title: "A Small Apartment in Hell"
+    author: "Michael Silverblatt"
+    date: "19 March 1995"
+    link: https://www.latimes.com/archives/la-xpm-1995-03-19-bk-44339-story.html
+    reader: 01m224msf2ph3ga7z7qdmh15hs
+  - title: "The Tunnel: A Topical Overview"
+    author: "H. L. Hix"
+    date: "2000"
+    link: https://www.dalkeyarchive.com/wp-content/uploads/pdf/Gass_Tunnel_Casebook/Hix_Overview.pdf
+    reader: 01ky460yqmtc9gn9qk6gtwc1r1
+  - title: "Sentenced to Sentences … Poetry and The Tunnel"
+    author: "Jonathan N. Barron"
+    date: "2000"
+    link: https://www.dalkeyarchive.com/wp-content/uploads/pdf/Gass_Tunnel_Casebook/Barron.pdf
+    reader: 01m23xdzfx6cb1qgcjbscv0cwz
+  - title: "Modernism’s Last Gasp and the Architecture of William H. Gass’s The Tunnel"
+    author: "Ted Morrissey"
+    date: "23 February 2017"
+    link: https://tedmorrissey.blog/2017/02/23/modernisms-last-gasp-and-the-architecture-of-william-h-gasss-the-tunnel/
+    reader: 01m1j1km361pf861n8mr11nrsv
+  - title: "Glass and Dirt: The Tunnel in Twelve Antitheses"
+    author: "David Auerbach"
+    date: "5 August 2020"
+    link: https://thetunnelat25.com/glass-and-dirt-the-tunnel-in-twelve-antitheses/
+    reader: 01ky45gt1da41gft434j82pjgb
+  - title: "The Tunnel: 25 Years and a Pandemic Later"
+    author: "Joy Williams and Josh Zajdman"
+    date: "14 August 2020"
+    link: https://thetunnelat25.com/232-2/
+    reader: 01ky458e0jy2f035a0rjv8t34j
+  - title: "Subterranean and Sublime: What William H. Gass’ The Tunnel Tells Us"
+    author: "Luke Shuffield"
+    date: "24 April 2026"
+    link: https://www.hobartpulp.com/web_features/subterranean-and-sublime-what-william-h-gass-the-tunnel-tells-us
+    reader: 01ky44w3neab3hnb5smhf6jgk1
+  - title: "The High Style of the Hater"
+    author: "Nicholas Dames"
+    date: "4 May 2026"
+    link: https://www.nplusonemag.com/issue-53/reviews/the-high-style-of-the-hater/
+    reader: 01ktj9xfehj3cm61aqj8astqq8
+  - title: "Taking the Villain’s Part"
+    author: "Hannah Smart"
+    date: "12 May 2026"
+    link: https://clereviewofbooks.com/taking-the-villains-part/
+    reader: 01ky1tc92xkpqfqpscqxb0045w
+# The passage goes below the dashes, as plain text.
+---

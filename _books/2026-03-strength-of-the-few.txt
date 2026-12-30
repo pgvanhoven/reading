@@ -1,0 +1,11 @@
+---
+title: "The Strength of the Few"
+author: "James Islington"
+year: 2026
+link: https://www.goodreads.com/book/show/169485073-the-strength-of-the-few
+cover: strength-of-the-few.webp
+pages: 736
+aspect: 0.664
+color: "#4b4754"
+# The passage goes below the dashes, as plain text.
+---

@@ -1,0 +1,11 @@
+---
+title: "Hyperion"
+author: "Dan Simmons"
+year: 2026
+link: https://www.goodreads.com/book/show/77566.Hyperion
+cover: hyperion.webp
+pages: 482
+aspect: 0.608
+color: "#a08160"
+# The passage goes below the dashes, as plain text.
+---

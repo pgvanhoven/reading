@@ -1,0 +1,11 @@
+---
+title: "By Night in Chile"
+author: "Roberto Bolaño"
+year: 2026
+link: https://www.goodreads.com/book/show/63031.By_Night_in_Chile
+cover: by-night-in-chile.webp
+pages: 118
+aspect: 0.6494
+color: "#ece3bb"
+# The passage goes below the dashes, as plain text.
+---

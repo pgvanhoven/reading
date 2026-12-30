@@ -1,0 +1,17 @@
+---
+title: "Culture and Value"
+author: "Ludwig Wittgenstein"
+year: 2026
+link: https://www.goodreads.com/book/show/124603.Culture_and_Value
+cover: culture-and-value.webp
+pages: 195
+aspect: 0.648
+color: "#cf3030"
+articles:
+  - title: "Ludwig and Franz"
+    author: "Aaron Labaree"
+    date: "26 August 2025"
+    link: https://lastyearssnow.substack.com/p/ludwig-and-franz
+    reader: 01k6thqmge0ns5jpdce60ckq8r
+# The passage goes below the dashes, as plain text.
+---

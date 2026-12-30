@@ -1,0 +1,17 @@
+---
+title: "Glass, Irony and God"
+author: "Anne Carson"
+year: 2026
+link: https://www.goodreads.com/book/show/150250.Glass_Irony_and_God
+cover: glass-irony-and-god.webp
+pages: 160
+aspect: 0.645
+color: "#4a2a2b"
+articles:
+  - title: "A Glass Essay"
+    author: "Sarah Chihaya"
+    date: "June 2022"
+    link: https://yalereview.org/article/sarah-chihaya-anne-carson
+    reader: 01ktx7zjrz4b6x85vymn491s7f
+# The passage goes below the dashes, as plain text.
+---

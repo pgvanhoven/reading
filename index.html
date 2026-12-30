@@ -1,0 +1,90 @@
+---
+---
+{%- assign books = site.books | reverse -%}
+{%- if site.repository -%}
+  {%- assign repository = site.repository -%}
+{%- elsif jekyll.environment == "production" -%}
+  {%- assign repository = site.github.repository_nwo -%}
+{%- endif -%}
+{%- assign version = site.time | date: "%s" -%}
+<!DOCTYPE html>
+<!-- After Nicole Fitzgerald’s reading page, https://ninkle.github.io/reading -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Reading{% if site.name %} · {{ site.name | escape }}{% endif %}</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/reading.css?v={{ version }}">
+  <script src="assets/reading.js?v={{ version }}" defer></script>
+</head>
+<body data-repository="{{ repository }}">
+  <main>
+    <header>
+      {% if site.name %}<a class="back" href="{{ site.home | default: '/' }}">← {{ site.name | escape }}</a>{% else %}<span class="back"></span>{% endif %}
+      <h1>Reading</h1>
+      <nav aria-label="Filter by reading year"></nav>
+      <button id="mode" hidden>By author</button>
+    </header>
+    <section id="shelf" aria-label="Bookshelf" hidden></section>
+    <section id="authors" aria-label="Books by author" hidden></section>
+    <aside id="details" aria-label="Book details" hidden>
+      <button class="close" aria-label="Close details"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0 0l10 10M10 0L0 10"/></svg></button>
+      <div class="description">
+        <div class="jacket"></div>
+        <div class="byline" aria-live="polite">
+          <h2><a id="title"></a></h2>
+          <p id="author"></p>
+        </div>
+      </div>
+      <div class="browse">
+        <button aria-label="Previous book">←</button>
+        <span id="position"></span>
+        <button aria-label="Next book">→</button>
+      </div>
+      <div id="notes" tabindex="0" aria-label="Passage and related articles">
+        <blockquote id="passage"></blockquote>
+        <button id="edit"></button>
+        <form id="editor" hidden>
+          <textarea name="passage" rows="10" aria-label="Passage"></textarea>
+          <div id="connect" hidden>
+            <p>To save from this page, GitHub needs an access token that can change this site and nothing else.</p>
+            <ol>
+              <li><a id="new-token" target="_blank" rel="noopener">Make the token on GitHub</a>. The form is mostly filled in. Under “Repository access”, choose “Only select repositories” and pick “<span class="repository"></span>”.</li>
+              <li>Paste it here. This browser will remember it.</li>
+            </ol>
+            <input type="password" name="token" autocomplete="off" aria-label="GitHub access token">
+            <p>Or edit <a id="source" target="_blank" rel="noopener">this book’s file</a> on GitHub and put the passage below the dashes.</p>
+          </div>
+          <div class="actions"><button>Save</button><button type="button" id="cancel">Cancel</button></div>
+        </form>
+        <p id="status" role="status"></p>
+        <section id="articles" aria-label="Related articles"><h3>Related</h3><ul></ul></section>
+      </div>
+    </aside>
+    <ol id="catalog" aria-label="Reading list">
+      {%- for book in books %}{% if book.title %}
+      {%- capture id %}{{ book.path | split: "/" | last | split: ".txt" | first }}{% endcapture %}
+      <li data-id="{{ id }}" data-year="{{ book.year }}" data-cover="{{ book.cover }}" data-color="{{ book.color }}" data-pages="{{ book.pages }}" data-aspect="{{ book.aspect }}"{% if book.ink %} data-ink="{{ book.ink }}"{% endif %}{% if book.reread %} data-reread{% endif %}{% if book.surname %} data-surname="{{ book.surname | escape }}"{% endif %}>
+        <a href="{{ book.link | escape }}">{{ book.title | escape }}</a>
+        <span>{{ book.author | escape }}</span>
+        {%- assign passage = book.content | strip %}
+        {%- if passage != "" %}
+        <blockquote>{{ passage | escape }}</blockquote>
+        {%- endif %}
+        {%- if book.articles %}
+        <ul>
+          {%- for article in book.articles %}
+          {%- assign link = article.link %}
+          {%- if article.reader %}{% if site.articles != "original" or link == nil %}{% capture link %}https://read.readwise.io/read/{{ article.reader }}{% endcapture %}{% endif %}{% endif %}
+          <li><a href="{{ link | escape }}">{{ article.title | escape }}</a> <span>{{ article.author | escape }}, {{ article.date | escape }}</span></li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+      </li>
+      {%- endif %}{% endfor %}
+    </ol>
+  </main>
+</body>
+</html>

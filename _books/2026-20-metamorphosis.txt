@@ -1,0 +1,11 @@
+---
+title: "The Metamorphosis"
+author: "Franz Kafka"
+year: 2026
+link: https://www.goodreads.com/book/show/485894.The_Metamorphosis
+cover: metamorphosis.webp
+pages: 201
+aspect: 0.612
+color: "#a7685e"
+# The passage goes below the dashes, as plain text.
+---

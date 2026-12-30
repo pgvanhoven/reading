@@ -1,0 +1,11 @@
+---
+title: "The Fall of Hyperion"
+author: "Dan Simmons"
+year: 2026
+link: https://www.goodreads.com/book/show/77565.The_Fall_of_Hyperion
+cover: fall-of-hyperion.webp
+pages: 517
+aspect: 0.604
+color: "#4f4c3b"
+# The passage goes below the dashes, as plain text.
+---

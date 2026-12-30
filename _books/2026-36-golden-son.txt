@@ -1,0 +1,11 @@
+---
+title: "Golden Son"
+author: "Pierce Brown"
+year: 2026
+link: https://www.goodreads.com/book/show/18966819-golden-son
+cover: golden-son.webp
+pages: 466
+aspect: 0.6589
+color: "#a8853f"
+# The passage goes below the dashes, as plain text.
+---

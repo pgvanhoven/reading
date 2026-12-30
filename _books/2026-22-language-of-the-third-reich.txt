@@ -1,0 +1,11 @@
+---
+title: "The Language of the Third Reich"
+author: "Victor Klemperer"
+year: 2026
+link: https://www.goodreads.com/book/show/190562.The_Language_of_the_Third_Reich
+cover: language-of-the-third-reich.webp
+pages: 288
+aspect: 0.652
+color: "#b95b21"
+# The passage goes below the dashes, as plain text.
+---

@@ -1,0 +1,11 @@
+---
+title: "Dark Age"
+author: "Pierce Brown"
+year: 2026
+link: https://www.goodreads.com/book/show/29226553-dark-age
+cover: dark-age.webp
+pages: 704
+aspect: 0.658
+color: "#c8a852"
+# The passage goes below the dashes, as plain text.
+---

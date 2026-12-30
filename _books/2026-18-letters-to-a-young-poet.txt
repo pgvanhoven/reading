@@ -1,0 +1,11 @@
+---
+title: "Letters to a Young Poet"
+author: "Rainer Maria Rilke"
+year: 2026
+link: https://www.goodreads.com/book/show/46199.Letters_to_a_Young_Poet
+cover: letters-to-a-young-poet.webp
+pages: 80
+aspect: 0.632
+color: "#cfe1ef"
+# The passage goes below the dashes, as plain text.
+---

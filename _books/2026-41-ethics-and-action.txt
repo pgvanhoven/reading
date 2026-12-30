@@ -1,0 +1,22 @@
+---
+title: "Ethics and Action"
+author: "Peter Winch"
+year: 2026
+link: https://www.goodreads.com/book/show/778942.Ethics_and_Action
+cover: ethics-and-action.webp
+pages: 240
+aspect: 0.6568
+color: "#b62c43"
+articles:
+  - title: "Understanding a Primitive Society"
+    author: "Peter Winch"
+    date: "October 1964"
+    link: https://www.jstor.org/stable/20009143
+    reader: 01m3d1rfzgk2ctadtj2x2fh76q
+  - title: "Understanding a Primitive Society"
+    author: "H. O. Mounce"
+    date: "October 1973"
+    link: https://doi.org/10.1017/S0031819100042297
+    reader: 01m3d1rjfgtspx0zbbyf5nqgyk
+# The passage goes below the dashes, as plain text.
+---

@@ -1,0 +1,11 @@
+---
+title: "Iron Gold"
+author: "Pierce Brown"
+year: 2026
+link: https://www.goodreads.com/book/show/33257757-iron-gold
+cover: iron-gold.webp
+pages: 602
+aspect: 0.656
+color: "#f0ebe2"
+# The passage goes below the dashes, as plain text.
+---

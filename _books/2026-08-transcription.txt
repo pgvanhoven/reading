@@ -1,0 +1,11 @@
+---
+title: "Transcription"
+author: "Ben Lerner"
+year: 2026
+link: https://www.goodreads.com/book/show/231387262-transcription
+cover: transcription.webp
+pages: 144
+aspect: 0.652
+color: "#a58158"
+# The passage goes below the dashes, as plain text.
+---

@@ -1,0 +1,22 @@
+---
+title: "On the Calculation of Volume I"
+author: "Solvej Balle"
+year: 2026
+link: https://www.goodreads.com/book/show/208511270-on-the-calculation-of-volume-i
+cover: calculation-of-volume-1.webp
+pages: 176
+aspect: 0.624
+color: "#9ccb82"
+articles:
+  - title: "Solvej Balle’s Philosophy of Time"
+    author: "Clare Carlisle"
+    date: "16 March 2026"
+    link: https://yalereview.org/article/clare-carlisle-on-solvej-balle
+    reader: 01kpx52ymtdydtp2jd1g6ckb03
+  - title: "Solvej Balle’s Never-Ending November"
+    author: "Matt Weir"
+    date: "12 November 2026"
+    link: https://dissentmagazine.org/article/on-the-calculation-of-volume-book-review/
+    reader: 01m7qwnvb7nd2wf7w47vswzv4p
+# The passage goes below the dashes, as plain text.
+---

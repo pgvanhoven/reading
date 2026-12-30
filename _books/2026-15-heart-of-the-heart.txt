@@ -1,0 +1,17 @@
+---
+title: "In the Heart of the Heart of the Country"
+author: "William H. Gass"
+year: 2026
+link: https://www.goodreads.com/book/show/152653.In_the_Heart_of_the_Heart_of_the_Country_and_Other_Stories
+cover: heart-of-the-heart.webp
+pages: 240
+aspect: 0.6496
+color: "#7d4c64"
+articles:
+  - title: "The High Style of the Hater"
+    author: "Nicholas Dames"
+    date: "4 May 2026"
+    link: https://www.nplusonemag.com/issue-53/reviews/the-high-style-of-the-hater/
+    reader: 01ktj9xfehj3cm61aqj8astqq8
+# The passage goes below the dashes, as plain text.
+---

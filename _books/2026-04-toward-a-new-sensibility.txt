@@ -1,0 +1,17 @@
+---
+title: "Toward a New Sensibility"
+author: "O. K. Bouwsma"
+year: 2026
+link: https://www.goodreads.com/book/show/1350623.Toward_a_New_Sensibility
+cover: toward-a-new-sensibility.webp
+pages: 277
+aspect: 0.65
+color: "#5a7191"
+articles:
+  - title: "Resolute Reading"
+    author: "Kelly Dean Jolley"
+    date: "Fall 2014"
+    link: https://doi.org/10.5840/philtopics201442221
+    reader: 01kmbhravywjzzyk5xv9sg1mtj
+# The passage goes below the dashes, as plain text.
+---

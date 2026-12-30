@@ -1,0 +1,11 @@
+---
+title: "My Struggle: Book 1"
+author: "Karl Ove Knausgaard"
+year: 2026
+link: https://www.goodreads.com/book/show/26145543-my-struggle
+cover: my-struggle-1.webp
+pages: 441
+aspect: 0.666
+color: "#2a2422"
+# The passage goes below the dashes, as plain text.
+---

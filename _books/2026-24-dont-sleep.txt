@@ -1,0 +1,11 @@
+---
+title: "Don’t Sleep, There Are Snakes"
+author: "Daniel L. Everett"
+year: 2026
+link: https://www.goodreads.com/book/show/4420281-don-t-sleep-there-are-snakes
+cover: dont-sleep.webp
+pages: 304
+aspect: 0.656
+color: "#22332b"
+# The passage goes below the dashes, as plain text.
+---

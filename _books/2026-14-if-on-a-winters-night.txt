@@ -1,0 +1,11 @@
+---
+title: "If on a winter’s night a traveler"
+author: "Italo Calvino"
+year: 2026
+link: https://www.goodreads.com/book/show/374233.If_on_a_Winter_s_Night_a_Traveler
+cover: if-on-a-winters-night.webp
+pages: 260
+aspect: 0.65
+color: "#f2e9e0"
+# The passage goes below the dashes, as plain text.
+---

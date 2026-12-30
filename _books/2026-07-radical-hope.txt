@@ -1,0 +1,11 @@
+---
+title: "Radical Hope"
+author: "Jonathan Lear"
+year: 2026
+link: https://www.goodreads.com/book/show/335357.Radical_Hope
+cover: radical-hope.webp
+pages: 187
+aspect: 0.662
+color: "#aaa49e"
+# The passage goes below the dashes, as plain text.
+---

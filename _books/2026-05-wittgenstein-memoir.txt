@@ -1,0 +1,11 @@
+---
+title: "Ludwig Wittgenstein: A Memoir"
+author: "Norman Malcolm"
+year: 2026
+link: https://www.goodreads.com/book/show/195560.Ludwig_Wittgenstein
+cover: wittgenstein-memoir.webp
+pages: 144
+aspect: 0.656
+color: "#e6a075"
+# The passage goes below the dashes, as plain text.
+---

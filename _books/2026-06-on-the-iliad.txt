@@ -1,0 +1,17 @@
+---
+title: "On the Iliad"
+author: "Rachel Bespaloff"
+year: 2026
+link: https://www.goodreads.com/book/show/826921.On_the_Iliad
+cover: on-the-iliad.webp
+pages: 126
+aspect: 0.665
+color: "#cdb98d"
+articles:
+  - title: "The Iliad, or The Poem of Force"
+    author: "Simone Weil"
+    date: "1945"
+    link: https://theanarchistlibrary.org/library/simone-weil-the-iliad
+    reader: 01jgf7ebh81np95z2rdk2rtpw0
+# The passage goes below the dashes, as plain text.
+---

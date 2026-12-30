@@ -1,0 +1,12 @@
+---
+title: "Lonesome Dove"
+author: "Larry McMurtry"
+year: 2026
+link: https://www.goodreads.com/book/show/256008.Lonesome_Dove
+cover: lonesome-dove.webp
+pages: 960
+aspect: 0.6421
+color: "#d9bb7a"
+ink: "#2b2018"
+# The passage goes below the dashes, as plain text.
+---

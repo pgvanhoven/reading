@@ -1,0 +1,17 @@
+---
+title: "Remarks on the Foundations of Mathematics"
+author: "Ludwig Wittgenstein"
+year: 2026
+link: https://www.goodreads.com/book/show/63497.Remarks_on_the_Foundations_of_Mathematics
+cover: remarks-foundations-mathematics.webp
+pages: 444
+aspect: 0.656
+color: "#7b174b"
+articles:
+  - title: "Wittgenstein and Logical Necessity"
+    author: "Barry Stroud"
+    date: "October 1965"
+    link: https://doi.org/10.2307/2183126
+    reader: 01knj75hvdxkmh3mk6rt2bmpz2
+# The passage goes below the dashes, as plain text.
+---

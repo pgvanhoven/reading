@@ -1,0 +1,17 @@
+---
+title: "Omensetter’s Luck"
+author: "William H. Gass"
+year: 2026
+link: https://www.goodreads.com/book/show/156188.Omensetter_s_Luck
+cover: omensetters-luck.webp
+pages: 315
+aspect: 0.648
+color: "#d9d9d6"
+articles:
+  - title: "A Conversation with William Gass"
+    author: "Thomas LeClair"
+    date: "Autumn 1978"
+    link: https://www.jstor.org/stable/25303849
+    reader: 01ky44qkdkhm0zf1yxqyv2zr0d
+# The passage goes below the dashes, as plain text.
+---

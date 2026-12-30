@@ -1,0 +1,12 @@
+---
+title: "Music Against the Night"
+author: "Yiyun Li"
+year: 2026
+link: https://www.goodreads.com/book/show/244205250-music-against-the-night
+cover: music-against-the-night.webp
+pages: 338
+aspect: 0.648
+color: "#c78f62"
+ink: "#2a1a10"
+# The passage goes below the dashes, as plain text.
+---

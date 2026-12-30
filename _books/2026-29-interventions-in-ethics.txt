@@ -1,0 +1,11 @@
+---
+title: "Interventions in Ethics"
+author: "D. Z. Phillips"
+year: 2026
+link: https://www.goodreads.com/book/show/1803644.Interventions_in_Ethics
+cover: interventions-in-ethics.webp
+pages: 301
+aspect: 0.664
+color: "#eaa21c"
+# The passage goes below the dashes, as plain text.
+---

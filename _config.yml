@@ -1,0 +1,18 @@
+# Your name, and the page it links to. Leave both blank and the link disappears.
+name:
+home:
+
+# Where a related article opens: "reader" (your Reader copy) or "original".
+articles: reader
+
+# Passages are saved to the repository this site is published from.
+# Set this only if GitHub Pages is not the one building the site.
+# repository: your-name/reading
+
+title: Reading
+theme:
+collections:
+  books:
+    output: false
+exclude:
+  - README.md
