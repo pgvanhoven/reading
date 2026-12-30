@@ -40,7 +40,7 @@ New books find their own place on the shelf. The arrangement of the first 41 is 
 
 ## Settings
 
-`_config.yml` holds the name in the top left corner, the page it links to, and whether related articles open in Reader or at their source.
+`_config.yml` holds the name in the top left corner, the page it links to if you want one, and whether related articles open in Reader or at their source.
 
 ## Credits
 

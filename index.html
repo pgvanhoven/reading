@@ -22,7 +22,7 @@
 <body data-repository="{{ repository }}">
   <main>
     <header>
-      {% if site.name %}<a class="back" href="{{ site.home | default: '/' }}">← {{ site.name | escape }}</a>{% else %}<span class="back"></span>{% endif %}
+      {% if site.name and site.home %}<a class="back" href="{{ site.home | escape }}">← {{ site.name | escape }}</a>{% else %}<span class="back">{{ site.name | escape }}</span>{% endif %}
       <h1>Reading</h1>
       <nav aria-label="Filter by reading year"></nav>
       <button id="mode" hidden>By author</button>

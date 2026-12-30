@@ -1,5 +1,6 @@
-# Your name, and the page it links to. Leave both blank and the link disappears.
-name:
+# The name in the top left corner, and the page it links to. Leave home blank
+# and the name is plain text. Leave both blank and the corner is empty.
+name: Patrick Van Hoven
 home:
 
 # Where a related article opens: "reader" (your Reader copy) or "original".
