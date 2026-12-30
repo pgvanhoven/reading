@@ -1,0 +1,11 @@
+---
+title: "Lord of Chaos"
+author: "Robert Jordan"
+year: 2025
+link: https://www.goodreads.com/book/show/893762-lord-of-chaos
+cover: lord-of-chaos.webp
+pages: 716
+aspect: 0.656
+color: "#5b2f52"
+# The passage goes below the dashes, as plain text.
+---

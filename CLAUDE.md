@@ -15,7 +15,7 @@ Ask only when a title could be more than one book.
 
 ## Checking Reader for new articles
 
-Last checked: `2026-12-30T09:20:26Z`
+Last checked: `2026-12-30T19:05:00Z`
 
 Each book was compared with the whole library when it was added, so only what has been saved or changed since the time above needs a look. Do this when the owner asks, whenever you add a book, and when the scheduled task “Check Reader for new articles” runs, on the 1st of each month.
 

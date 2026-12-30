@@ -1,0 +1,11 @@
+---
+title: "The Shadow Rising"
+author: "Robert Jordan"
+year: 2025
+link: https://www.goodreads.com/book/show/893763-the-shadow-rising
+cover: shadow-rising.webp
+pages: 701
+aspect: 0.658
+color: "#7f95bd"
+# The passage goes below the dashes, as plain text.
+---

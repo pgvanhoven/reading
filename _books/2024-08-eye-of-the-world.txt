@@ -1,0 +1,17 @@
+---
+title: "The Eye of the World"
+author: "Robert Jordan"
+year: 2024
+link: https://www.goodreads.com/book/show/893760-the-eye-of-the-world
+cover: eye-of-the-world.webp
+pages: 670
+aspect: 0.658
+color: "#1d3f63"
+articles:
+  - title: "Nietzsche and the Wheel of Time"
+    author: "Stefan Bertram-Lee"
+    date: "30 March 2025"
+    reader: 01jqm0jttw3fzb7m5sr2t2fdpc
+    link: https://benburgis.substack.com/p/nietzsche-and-the-wheel-of-time
+# The passage goes below the dashes, as plain text.
+---

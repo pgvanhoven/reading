@@ -34,35 +34,30 @@ const places = [
   [
     { stack:true, align:'end', books:[['for-love-of-the-world',15,82],['origins-of-totalitarianism',13,83],['eichmann-in-jerusalem',10,84],['between-past-and-future',10,84],['responsibility-and-judgment',10,84],['crises-of-the-republic',9,85]] }
   ],
-  // Homer and Hesiod, the plays, Plato
+  // Homer and Hesiod with Plato, the plays, the Middle Ages
   [
-    { books:[['the-odyssey',13,84],['on-the-iliad',7,78],['the-poem-of-force',7,81],['works-and-days',7,84]] },
-    { angle:-24, books:[['shame-and-necessity',9,88]] }
+    { books:[['the-odyssey',13,84],['on-the-iliad',7,78],['the-poem-of-force',7,81],['works-and-days',7,84],['shame-and-necessity',9,88],['alcibiades',9,86],['the-republic',12,86],['symposium',7,86],['meno',6,84]] }
   ],
   [
     { stack:true, books:[['lysistrata',7,85],['bacchae',7,85],['medea',7,84],['ajax',7,84],['antigone',7,85],['oedipus-rex',6,78]] }
   ],
   [
-    { angle:27, books:[['meno',6,84],['symposium',7,86]] },
-    { books:[['alcibiades',9,86],['the-republic',12,86]] }
-  ],
-  // Shakespeare and the poets, the Middle Ages, philologists and the history of ideas
-  [
-    { stack:true, books:[['richard-iii',11,87],['henry-vi-part-3',10,86],['henry-vi-part-2',10,86],['henry-vi-part-1',10,86],['collected-poems',8,84],['glass-irony-and-god',8,81],['letters-to-a-young-poet',6,80]] }
-  ],
-  [
     { books:[['lais-of-marie-de-france',8,84],['story-of-the-grail',10,83],['romance-of-the-rose',11,83],['divine-comedy',15,87]] },
     { angle:-22, books:[['vita-nuova',7,84]] }
+  ],
+  // Shakespeare and the poets, philologists and the history of ideas, Gass and Williams
+  [
+    { stack:true, books:[['richard-iii',11,87],['henry-vi-part-3',10,86],['henry-vi-part-2',10,86],['henry-vi-part-1',10,86],['collected-poems',8,84],['glass-irony-and-god',8,81],['letters-to-a-young-poet',6,80]] }
   ],
   [
     { angle:23, books:[['dont-sleep',10,93]] },
     { books:[['the-wandering-scholars',11,84],['the-great-chain-of-being',11,87],['mimesis',15,89]] }
   ],
-  // Gass and Williams, American novels, novels in translation
   [
     { books:[['the-tunnel',15,91],['heart-of-the-heart',9,84],['omensetters-luck',10,79]] },
     { angle:-24, books:[['2025-01-stoner',9,81],['stoner',9,81]] }
   ],
+  // American novels, novels in translation, later novels in English
   [
     { books:[['lonesome-dove',15,78],['the-secret-history',14,85]] },
     { angle:-24, books:[['the-wapshot-chronicle',10,81],['train-dreams',7,76]] }
@@ -70,17 +65,20 @@ const places = [
   [
     { stack:true, align:'end', books:[['my-struggle-1',12,84],['if-on-a-winters-night',9,82],['calculation-of-volume-1',8,81],['by-night-in-chile',7,80],['metamorphosis',8,74]] }
   ],
-  // Pierce Brown, Simmons and Islington, later novels in English
+  [
+    { books:[['the-last-samurai',13,87],['remains-of-the-day',9,79],['music-against-the-night',10,88]] },
+    { angle:-26, books:[['transcription',7,82]] }
+  ],
+  // Pierce Brown, Robert Jordan, Simmons and Islington
   [
     { stack:true, books:[['dark-age',15,94],['iron-gold',14,93],['morning-star',13,93],['golden-son',12,92],['red-rising',11,92]] }
   ],
   [
-    { angle:24, books:[['hyperion',13,75]] },
-    { books:[['fall-of-hyperion',13,76],['will-of-the-many',15,91],['strength-of-the-few',15,93]] }
+    { books:[['eye-of-the-world',14,84],['great-hunt',13,84],['dragon-reborn',13,83],['shadow-rising',14,85],['fires-of-heaven',14,85],['lord-of-chaos',14,86],['new-spring',9,83]] }
   ],
   [
-    { books:[['the-last-samurai',13,87],['remains-of-the-day',9,79],['music-against-the-night',10,88]] },
-    { angle:-26, books:[['transcription',7,82]] }
+    { angle:24, books:[['hyperion',13,75]] },
+    { books:[['fall-of-hyperion',13,76],['will-of-the-many',15,91],['strength-of-the-few',15,93]] }
   ]
 ];
 
