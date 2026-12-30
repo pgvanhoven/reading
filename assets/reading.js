@@ -47,7 +47,7 @@ const places = [
   ],
   // Shakespeare and the poets, philologists and the history of ideas, Gass and Williams
   [
-    { stack:true, books:[['richard-iii',11,87],['henry-vi-part-3',10,86],['henry-vi-part-2',10,86],['henry-vi-part-1',10,86],['collected-poems',8,84],['glass-irony-and-god',8,81],['letters-to-a-young-poet',6,80]] }
+    { stack:true, books:[['richard-iii',11,87],['henry-vi-part-3',10,86],['henry-vi-part-2',10,86],['henry-vi-part-1',10,86],['new-and-selected-poems-1',9,83],['collected-poems',8,84],['glass-irony-and-god',8,81],['letters-to-a-young-poet',6,80]] }
   ],
   [
     { angle:23, books:[['dont-sleep',10,93]] },

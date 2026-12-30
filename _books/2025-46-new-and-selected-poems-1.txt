@@ -1,0 +1,17 @@
+---
+title: "New and Selected Poems, Volume One"
+author: "Mary Oliver"
+year: 2025
+link: https://www.goodreads.com/book/show/71642.New_and_Selected_Poems_Volume_One
+cover: new-and-selected-poems-1.webp
+pages: 255
+aspect: 0.666
+color: "#557886"
+articles:
+  - title: "Is Mary Oliver Embarrassing?"
+    author: "Maggie Millner"
+    date: "2 September 2025"
+    link: https://yalereview.org/article/millner-is-mary-oliver-embarrassing
+    reader: 01kc0ke07j7gj9vk9a802hfatx
+# The passage goes below the dashes, as plain text.
+---
