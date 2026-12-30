@@ -45,7 +45,7 @@ A book with `class: "Law and Shakespeare"` has a sticker on its spine and names 
 
 ## Related articles
 
-Something you save to Reader after its book is on the shelf doesn’t appear here by itself. Ask Claude to check Reader. `CLAUDE.md` holds the time of the last check, so only what was saved or changed since then has to be read, and every book is compared with it.
+Something you save to Reader after its book is on the shelf appears here after the next check, on the 1st of each month. For a sooner one, ask Claude to check Reader. `CLAUDE.md` holds the time of the last check, so only what was saved or changed since then has to be read, and every book is compared with it.
 
 ## Settings
 

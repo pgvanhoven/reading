@@ -17,7 +17,7 @@ Ask only when a title could be more than one book.
 
 Last checked: `2026-12-30T09:20:26Z`
 
-Each book was compared with the whole library when it was added, so only what has been saved or changed since the time above needs a look. Do this when the owner asks, and whenever you add a book.
+Each book was compared with the whole library when it was added, so only what has been saved or changed since the time above needs a look. Do this when the owner asks, whenever you add a book, and when the scheduled task “Check Reader for new articles” runs, on the 1st of each month.
 
 1. List Reader documents with `updated_after` set to that time, through every page, with their title, author, location and summary. Leave out the ones in `feed`, which the owner hasn’t saved. A piece moved out of the feed counts as changed, so it turns up here.
 2. Compare each one with every book in `_books`, by the rule in step 5 above. Open whatever might fit, because a title can hide its subject: “If Plato Only Knew” reviews a translation of the *Republic*.
