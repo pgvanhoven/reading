@@ -11,7 +11,7 @@ The page asks search engines not to list it, but anyone who has the address can 
 
 ## Adding a passage
 
-**On the page.** Click a book, choose “Add a passage”, paste it in and save. The first time, the page asks for a GitHub access token and links to the form for making one. Limit the token to this repository. It is kept in that browser only, and lasts a year. To cut a browser off, delete the token on GitHub under Settings → Developer settings. Visitors see the button too, but can’t save without a token.
+**On the page.** Open the page once with `?edit` at the end of its address in each browser you want to write from. A browser that already has your token doesn’t need this. Then click a book, choose “Add a passage”, paste it in and save. The first time, the page asks for a GitHub access token and links to the form for making one. Limit the token to this repository. It is kept in that browser only, and lasts a year. To cut a browser off, delete the token on GitHub under Settings → Developer settings. Visitors don’t see the button. Someone who adds `?edit` does, but can’t save without a token for this repository.
 
 The browser you saved from shows the passage straight away, and the public page follows in a minute or two. GitHub rebuilds a site about ten times an hour, so after a long run of saves the public page can lag.
 

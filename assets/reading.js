@@ -455,7 +455,7 @@ function showNotes(message='') {
   $('#passage').replaceChildren(...paragraphs(current.quote));
   $('#passage').hidden = !current.quote;
   $('#edit').textContent = current.quote ? 'Edit passage' : 'Add a passage';
-  $('#edit').hidden = false;
+  $('#edit').hidden = !kept.get('owner');
   $('#articles').hidden = !current.articles;
   $('#articles ul').replaceChildren(...(current.articles ? current.articles.cloneNode(true).children : []));
   $('#status').textContent = message;
@@ -828,6 +828,17 @@ form.onsubmit = async e => {
     save.disabled = false;
   }
 };
+
+// Only the owner's browsers show the passage button: one that has saved with a
+// token, or one that has opened the page with ?edit. The button is a convenience.
+// What stops everyone else from saving is GitHub, which wants the owner's token.
+if (kept.get('token')) kept.set('owner',true);
+if (new URLSearchParams(location.search).has('edit')) {
+  kept.set('owner',true);
+  const url = new URL(location.href);
+  url.searchParams.delete('edit');
+  history.replaceState(null,'',url);
+}
 
 const preferred = named(new URLSearchParams(location.search).get('book'));
 filter(preferred);
