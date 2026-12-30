@@ -78,7 +78,7 @@
           {%- for article in book.articles %}
           {%- assign link = article.link %}
           {%- if article.reader %}{% if site.articles != "original" or link == nil %}{% capture link %}https://read.readwise.io/read/{{ article.reader }}{% endcapture %}{% endif %}{% endif %}
-          <li><a href="{{ link | escape }}">{{ article.title | escape }}</a> <span>{{ article.author | escape }}, {{ article.date | escape }}</span></li>
+          <li><a href="{{ link | escape }}" target="_blank" rel="noopener">{{ article.title | escape }}</a> <span>{{ article.author | escape }}, {{ article.date | escape }}</span></li>
           {%- endfor %}
         </ul>
         {%- endif %}
