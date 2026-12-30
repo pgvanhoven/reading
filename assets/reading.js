@@ -8,7 +8,7 @@
 // listed here are given a place automatically.
 const bays = [
   [
-    { books:[['mimesis',15,92],['letters-to-a-young-poet',6,80],['language-of-the-third-reich',10,85],['remarks-foundations-mathematics',12,90]] },
+    { books:[['mimesis',15,89],['letters-to-a-young-poet',6,80],['language-of-the-third-reich',10,85],['remarks-foundations-mathematics',12,88]] },
     { angle:-24, books:[['on-the-iliad',7,78],['by-night-in-chile',7,80]] }
   ],
   [
@@ -248,8 +248,10 @@ function place(bay, [book,w,h], x, bottom, angle, exposed) {
     '--bend:'+(3+rand()*15)+'%;--shine:'+(rand()*.12+.03)+';--wear:'+(rand()*.23+.06);
   // Express movement in each spine's local coordinates. Viewport changes
   // should resize the pose without starting another transform transition.
-  const offset = (dx,dy) => (-100*dx/w)+'%, '+(-100*dy/h)+'%';
-  button.style.setProperty('--pulled', offset(1.94,1.78));
+  const offset = (dx,dy) => (-100*dx*reach/w)+'%, '+(-100*dy*reach/h)+'%';
+  // Pulled out, a standing book keeps its feet on the board and one in a pile
+  // slides along the book beneath it.
+  button.style.setProperty('--pulled', angle===90 ? offset(0,1.78) : offset(1.94,-.5));
   button.style.setProperty('--lifted', offset(2.75,2.72));
   button.innerHTML = '<span class="volume"><span class="side"></span><span class="pages"></span><span class="binding"></span></span>';
   const binding = button.querySelector('.binding');
@@ -300,9 +302,11 @@ function fill(groups,index) {
     const {books,angle=0,align,stack} = group;
     if (stack) {
       let y = 2.5;
-      const base = align==='end' ? 105-Math.max(...books.map(b=>b[2])) : 3;
-      for (const tuple of books) {
+      const base = align==='end' ? 102-Math.max(...books.map(b=>b[2])) : 3;
+      for (const [n,tuple] of books.entries()) {
         place(bay,tuple,base+rand()*3,y+tuple[1],90,false);
+        tuple[0].button.style.setProperty('--layer',books.length-n);
+        tuple[0].button.style.setProperty('--tip',n ? '-5deg' : '0deg');
         y += tuple[1]+.28;
       }
       continue;
@@ -461,7 +465,10 @@ shelveBooks();
 const columns = bays.length>8 ? 3 : 2;
 const rows = Math.max(columns*2, Math.ceil(bays.length/columns));
 while (bays.length<columns*rows) bays.push([]);
-shelf.style.cssText = '--columns:'+columns+';--rows:'+rows+';aspect-ratio:'+columns*108+' / '+rows*96;
+// Books are larger on two columns than on her three. This keeps their movement
+// the same size as hers in relation to the case.
+const reach = columns/3;
+shelf.style.cssText = '--columns:'+columns+';--rows:'+rows+';--reach:'+reach+';aspect-ratio:'+columns*108+' / '+rows*96;
 bays.forEach(fill);
 film();
 

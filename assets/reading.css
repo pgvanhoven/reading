@@ -114,10 +114,10 @@ nav [aria-pressed=true]::before {
   inset: 0;
   background: linear-gradient(90deg, #a9a699, #fffefa 50%, #bcbbaa) right / .65% 100% no-repeat;
   box-shadow: inset 0 1px 1px #827c6b, inset 0 3px 1px #deddd4;
-  z-index: 8;
+  z-index: 28;
   pointer-events: none;
 }
-.grain { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 9; pointer-events: none; mix-blend-mode: overlay; opacity: .11; }
+.grain { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 29; pointer-events: none; mix-blend-mode: overlay; opacity: .11; }
 .bay {
   position: relative;
   background:
@@ -208,12 +208,17 @@ nav [aria-pressed=true]::before {
 }
 .book:disabled { pointer-events: none; cursor: default; }
 .book:disabled .binding, .book:disabled .side { filter: saturate(.27) brightness(.79) contrast(.88); }
-.book.out { z-index: 3; }
-.book.out .volume { transform: translate(var(--pulled)) scale(1.0714) rotateY(-10deg) rotateX(-4deg); }
+/* The books of the chosen year stand out a little from the shelf, without
+   growing. In a pile, each spine stays in front of the cover above it, and the
+   lowest book lies on the board, so its cover does not show. */
+.book.out { z-index: calc(3 + var(--layer, 0)); }
+.book.out .volume { transform: translate(var(--pulled)) scale(1) rotateY(calc(-10deg * var(--reach))) rotateX(calc(-4deg * var(--reach))); }
 .book.out .binding { box-shadow: -1.1cqw .95cqw 2cqw #2218094c, -.45cqw .35cqw .72cqw #120e0836; }
-.book.inspecting, .book:focus-visible { z-index: 6; }
+.book.out.flat .volume { transform: translate(var(--pulled)) scale(1) rotateY(calc(var(--tip) * var(--reach))) rotateX(calc(-4deg * var(--reach))); }
+.book.out.flat .binding { box-shadow: 1.1cqw .95cqw 2cqw #2218094c, .45cqw .35cqw .72cqw #120e0836; }
+.book.inspecting, .book:focus-visible { z-index: 20; }
 .book.inspecting .volume, .book:focus-visible .volume {
-  transform: translate(var(--lifted)) scale(1.0976) rotateY(-14deg) rotateX(-5deg);
+  transform: translate(var(--lifted)) scale(calc(1 + .0976 * var(--reach))) rotateY(calc(-14deg * var(--reach))) rotateX(calc(-5deg * var(--reach)));
   transition-delay: 0s;
 }
 .book.inspecting .binding { box-shadow: -1.9cqw 1.2cqw 2.55cqw #261e1248, -.5cqw .4cqw .8cqw #05050332; }
