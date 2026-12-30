@@ -1,0 +1,13 @@
+---
+title: "The German Ideology"
+author: "Karl Marx and Friedrich Engels"
+year: 2024
+link: https://www.goodreads.com/book/show/188227.The_German_Ideology
+cover: german-ideology.webp
+pages: 158
+aspect: 0.654
+color: "#8a1a62"
+surname: "Marx & Engels"
+class: "Kant and the 19th Century"
+# The passage goes below the dashes, as plain text.
+---

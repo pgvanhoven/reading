@@ -1,0 +1,12 @@
+---
+title: "On the Social Contract"
+author: "Jean-Jacques Rousseau"
+year: 2025
+link: https://www.goodreads.com/book/show/43309907-on-the-social-contract
+cover: social-contract.webp
+pages: 176
+aspect: 0.648
+color: "#204b82"
+class: "Plato and Rousseau"
+# The passage goes below the dashes, as plain text.
+---

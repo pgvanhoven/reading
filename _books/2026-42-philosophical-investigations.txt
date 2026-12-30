@@ -1,0 +1,67 @@
+---
+title: "Philosophical Investigations"
+author: "Ludwig Wittgenstein"
+year: 2026
+link: https://www.goodreads.com/book/show/12073.Philosophical_Investigations
+cover: philosophical-investigations.webp
+pages: 464
+aspect: 0.658
+color: "#b0a9bc"
+class: "Wittgenstein: Mind"
+articles:
+  - title: "Fog-like Sensations"
+    author: "Michael Frayn"
+    date: "1964"
+    link: https://www.stevepetersen.net/wittgenstein-fog.html
+    reader: 01jccndh3k8tt9bd0gqfg2t20g
+  - title: "Operationalism and Ordinary Language: A Critique of Wittgenstein"
+    author: "C. S. Chihara and J. A. Fodor"
+    date: "October 1965"
+    link: https://doi.org/10.1007/978-1-349-15269-8_15
+    reader: 01j8p2xv4ec4tkdbpysjdyc8jc
+  - title: "Wittgenstein on the Nature of Mind"
+    author: "Norman Malcolm"
+    date: "1977"
+    link: https://doi.org/10.7591/9781501738760-007
+    reader: 01ma38debr427bpvymer01mr9x
+  - title: "Excursus on Wittgenstein’s Vision of Language"
+    author: "Stanley Cavell"
+    date: "1979"
+    link: https://doi.org/10.1093/oso/9780195131079.003.0007
+    reader: 01jhvnprv21r412t421warqbed
+  - title: "I Want You to Bring Me a Slab: Remarks on the Opening Sections of the “Philosophical Investigations”"
+    author: "Warren Goldfarb"
+    date: "September 1983"
+    link: https://www.jstor.org/stable/20115907
+    reader: 01k86gcz1tcct7ee20n7kc7w4t
+  - title: "Wittgenstein on Following a Rule"
+    author: "John McDowell"
+    date: "March 1984"
+    link: https://doi.org/10.1007/BF00485246
+    reader: 01k9jzrdh3941n8pdtgnpq8w00
+  - title: "Turning to Stone"
+    author: "Norman Malcolm"
+    date: "April 1989"
+    link: https://doi.org/10.1111/j.1467-9205.1989.tb00266.x
+    reader: 01ma57awd4t38py3na6bkv7fd3
+  - title: "Philosophical Investigations §122: Neglected Aspects"
+    author: "Gordon Baker"
+    date: "1991"
+    reader: 01m5axcy4jnh5cj6nhkf8g6ta2
+  - title: "Kripke’s Second Paragraph of Philosophical Investigations 201"
+    author: "Samuel Weir"
+    date: "April 2007"
+    link: https://doi.org/10.1111/j.1467-9205.2007.00316.x
+    reader: 01k9fp138syr2r75dzn6km6a3e
+  - title: "Rule-Following Revisited"
+    author: "Warren Goldfarb"
+    date: "2012"
+    link: https://doi.org/10.1093/acprof:oso/9780199737666.003.0005
+    reader: 01kzsaz5pbbz2stgfmqzw4vdf7
+  - title: "Resolute Reading"
+    author: "Kelly Dean Jolley"
+    date: "Fall 2014"
+    link: https://doi.org/10.5840/philtopics201442221
+    reader: 01kmbhravywjzzyk5xv9sg1mtj
+# The passage goes below the dashes, as plain text.
+---

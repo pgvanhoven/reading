@@ -1,0 +1,12 @@
+---
+title: "Lysistrata"
+author: "Aristophanes"
+year: 2025
+link: https://www.goodreads.com/book/show/1591.Lysistrata
+cover: lysistrata.webp
+pages: 132
+aspect: 0.642
+color: "#f08cc6"
+class: "Intro to Greek Civilization"
+# The passage goes below the dashes, as plain text.
+---

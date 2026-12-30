@@ -1,0 +1,12 @@
+---
+title: "Emile, or On Education"
+author: "Jean-Jacques Rousseau"
+year: 2025
+link: https://www.goodreads.com/book/show/326679.Emile_or_On_Education
+cover: emile.webp
+pages: 512
+aspect: 0.638
+color: "#9bbed0"
+class: "Plato and Rousseau"
+# The passage goes below the dashes, as plain text.
+---

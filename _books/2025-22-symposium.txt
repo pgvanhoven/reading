@@ -1,0 +1,12 @@
+---
+title: "Symposium"
+author: "Plato"
+year: 2025
+link: https://www.goodreads.com/book/show/96986.Symposium
+cover: symposium.webp
+pages: 112
+aspect: 0.616
+color: "#f4f5f2"
+class: "Intro to Greek Civilization"
+# The passage goes below the dashes, as plain text.
+---

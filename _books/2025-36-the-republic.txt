@@ -1,0 +1,28 @@
+---
+title: "The Republic"
+author: "Plato"
+year: 2025
+link: https://www.goodreads.com/book/show/30289.The_Republic
+cover: the-republic.webp
+pages: 416
+aspect: 0.626
+color: "#d89a75"
+class: "Plato and Rousseau"
+articles:
+  - title: "If Plato Only Knew"
+    author: "Gilbert Ryle"
+    date: "6 November 1969"
+    link: https://www.nybooks.com/articles/1969/11/06/if-plato-only-knew/
+    reader: 01m476w0qhy3q1pakcfrt5068w
+  - title: "Plato’s “Republic” was a totalitarian nightmare, not a utopia"
+    author: "Scotty Hendricks"
+    date: "19 September 2022"
+    link: https://bigthink.com/the-future/platos-republic-dystopia/
+    reader: 01gkgft7kag4ez51dftxj1qwrj
+  - title: "Plato and the Poets"
+    author: "Elaine Scarry"
+    date: "8 October 2025"
+    link: https://www.bostonreview.net/articles/plato-and-the-poets/
+    reader: 01kcf73mx14kg4ehfwydqyqd8b
+# The passage goes below the dashes, as plain text.
+---

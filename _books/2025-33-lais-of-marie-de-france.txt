@@ -1,0 +1,13 @@
+---
+title: "The Lais of Marie de France"
+author: "Marie de France"
+year: 2025
+link: https://www.goodreads.com/book/show/119079.The_Lais_of_Marie_de_France
+cover: lais-of-marie-de-france.webp
+pages: 164
+aspect: 0.652
+color: "#80683a"
+surname: "Marie de France"
+class: "Grail, Rose, Dante"
+# The passage goes below the dashes, as plain text.
+---

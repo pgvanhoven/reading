@@ -1,0 +1,12 @@
+---
+title: "Works and Days"
+author: "Hesiod"
+year: 2025
+link: https://www.goodreads.com/book/show/32024554-works-and-days
+cover: works-and-days.webp
+pages: 112
+aspect: 0.652
+color: "#e6d2ab"
+class: "Intro to Greek Civilization"
+# The passage goes below the dashes, as plain text.
+---

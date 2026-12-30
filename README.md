@@ -33,15 +33,19 @@ Copy any file in `_books` and name the copy `2027-01-short-title.txt`: the year,
 | `color` | The spine, as `"#80775f"`. Keep the quotation marks. |
 | `ink` | Optional. Runs the cover art onto the spine, with lettering in this colour. |
 | `reread` | `true` for a book you’ve read before. |
-| `class` | `true` for a book you read for class. |
-| `surname` | Only for names that file under more than the last word, such as `García Márquez`. |
+| `class` | The name of the class, for a book you read for one, or just `true`. |
+| `surname` | The name an author files under, if that isn’t just the last word, such as `García Márquez` or `Dante`. It goes on the spine too. |
 | `articles` | Each has a `title`, `author` and `date`, and a `link`, a `reader` id or both. The id is the last part of the address when the article is open in Reader. |
 
 A new book finds its own place on the shelf, beside others by its author if there are any. The places chosen by hand are at the top of `assets/reading.js`: an author’s books stand together, and books on one subject stand near each other. `CLAUDE.md` has the rules for adding and shelving books, which Claude reads when it works on this repository.
 
 ## Class books
 
-A book with `class: true` has a sticker on its spine and says “Read for class” when it’s selected. Once at least one book has it, you can switch between all books, class books and home books. The class and home bookcases arrange themselves.
+A book with `class: "Law and Shakespeare"` has a sticker on its spine and names the class when it’s selected. With `class: true` it says “Read for class” instead. Once at least one book has either, you can switch between all books, class books and home books. The class and home bookcases arrange themselves.
+
+## Related articles
+
+Something you save to Reader after its book is on the shelf doesn’t appear here by itself. Ask Claude to check Reader. `CLAUDE.md` holds the time of the last check, so only what was saved or changed since then has to be read, and every book is compared with it.
 
 ## Settings
 

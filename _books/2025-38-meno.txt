@@ -1,0 +1,12 @@
+---
+title: "Meno"
+author: "Plato"
+year: 2025
+link: https://www.goodreads.com/book/show/846122.Meno
+cover: meno.webp
+pages: 33
+aspect: 0.648
+color: "#8aa6a2"
+class: "Plato and Rousseau"
+# The passage goes below the dashes, as plain text.
+---

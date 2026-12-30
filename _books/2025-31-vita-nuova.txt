@@ -1,0 +1,13 @@
+---
+title: "Vita Nuova"
+author: "Dante Alighieri"
+year: 2025
+link: https://www.goodreads.com/book/show/4863710-vita-nuova
+cover: vita-nuova.webp
+pages: 128
+aspect: 0.654
+color: "#5c6a49"
+surname: "Dante"
+class: "Grail, Rose, Dante"
+# The passage goes below the dashes, as plain text.
+---

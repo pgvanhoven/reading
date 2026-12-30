@@ -1,0 +1,58 @@
+---
+title: "Tractatus Logico-Philosophicus"
+author: "Ludwig Wittgenstein"
+year: 2025
+link: https://www.goodreads.com/book/show/12075.Tractatus_Logico_Philosophicus
+cover: tractatus.webp
+pages: 142
+aspect: 0.65
+color: "#a37074"
+class: "Language, Method, Nonsense"
+articles:
+  - title: "Throwing Away the Ladder"
+    author: "Cora Diamond"
+    date: "January 1988"
+    link: https://doi.org/10.1017/S0031819100043102
+    reader: 01khvm1r464jkzemr8758pebw1
+  - title: "Throwing Away the Top of the Ladder"
+    author: "James Conant"
+    date: "Spring 1990"
+    link: https://yalereview.org/volume-lxxix-no-3-november-1990-spring-1990
+    reader: 01kj96vbyfthdqbqw3y1rzhdzr
+  - title: "Ethics, Imagination and the Method of Wittgenstein’s Tractatus"
+    author: "Cora Diamond"
+    date: "1991"
+    link: https://doi.org/10.4324/9780203449400_chapter_7
+    reader: 01jt298a8w0b6rdfmpp9t58haw
+  - title: "On Reading the Tractatus Resolutely"
+    author: "James Conant and Cora Diamond"
+    date: "2004"
+    link: https://static.hum.uchicago.edu/philosophy/conant/03ConantDiamond.pdf
+    reader: 01kcfhzbxs7btjt5nqzvzhcp0s
+  - title: "Resolute Reading"
+    author: "Kelly Dean Jolley"
+    date: "Fall 2014"
+    link: https://doi.org/10.5840/philtopics201442221
+    reader: 01kmbhravywjzzyk5xv9sg1mtj
+  - title: "How the “Tractatus” Was Meant to Be Read"
+    author: "P. M. S. Hacker"
+    date: "October 2015"
+    link: https://doi.org/10.1093/pq/pqv050
+    reader: 01m3g5qwbwjwx1rjcth0kr5y7f
+  - title: "The Personal Is Philosophical"
+    author: "Kieran Setiya"
+    date: "28 March 2022"
+    link: https://www.bostonreview.net/articles/the-personal-is-philosophical/
+    reader: 01kcfjyhadn1ngyjtbkn5xv0db
+  - title: "Wittgenstein at war"
+    author: "Thomas Nagel"
+    date: "11 July 2022"
+    link: https://www.newstatesman.com/ideas/2022/07/wittgenstein-at-war
+    reader: 01k66dnbxy1mvbckhy8xfdwsp2
+  - title: "A Century of Serious Difficulty"
+    author: "Johanna Winant"
+    date: "7 December 2022"
+    link: https://www.bostonreview.net/articles/a-century-of-serious-difficulty/
+    reader: 01kcf75cs7tkgcbfq720v33qyq
+# The passage goes below the dashes, as plain text.
+---

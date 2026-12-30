@@ -1,0 +1,12 @@
+---
+title: "Bacchae"
+author: "Euripides"
+year: 2025
+link: https://www.goodreads.com/book/show/257478.Bacchae
+cover: bacchae.webp
+pages: 128
+aspect: 0.632
+color: "#7b797a"
+class: "Intro to Greek Civilization"
+# The passage goes below the dashes, as plain text.
+---

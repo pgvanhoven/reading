@@ -1,0 +1,12 @@
+---
+title: "Between Past and Future"
+author: "Hannah Arendt"
+year: 2025
+link: https://www.goodreads.com/book/show/127226.Between_Past_and_Future
+cover: between-past-and-future.webp
+pages: 298
+aspect: 0.654
+color: "#b92c1e"
+class: "Arendt’s Judgments"
+# The passage goes below the dashes, as plain text.
+---

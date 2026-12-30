@@ -1,0 +1,18 @@
+---
+title: "Leviathan"
+author: "Thomas Hobbes"
+year: 2024
+link: https://www.goodreads.com/book/show/91953.Leviathan
+cover: leviathan.webp
+pages: 736
+aspect: 0.654
+color: "#c9cac4"
+class: "Political Philosophy"
+articles:
+  - title: "Normativity and Projection in Hobbes’s Leviathan"
+    author: "Stephen Darwall"
+    date: "July 2000"
+    link: https://doi.org/10.1215/00318108-109-3-313
+    reader: 01jd0emajwvt0ajf8jw1b9b7hc
+# The passage goes below the dashes, as plain text.
+---

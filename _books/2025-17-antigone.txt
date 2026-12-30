@@ -1,0 +1,17 @@
+---
+title: "Antigone"
+author: "Sophocles"
+year: 2025
+link: https://www.goodreads.com/book/show/1299294.Antigone
+cover: antigone.webp
+pages: 128
+aspect: 0.632
+color: "#d9d9d7"
+class: "Intro to Greek Civilization"
+articles:
+  - title: "Sophocles’ Antigone: conflict, vision, and simplification"
+    author: "Martha Nussbaum"
+    date: "1986"
+    reader: 01jqa37q7mr2mpxg7h9k66ex2p
+# The passage goes below the dashes, as plain text.
+---

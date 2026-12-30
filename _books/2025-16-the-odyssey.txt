@@ -1,0 +1,28 @@
+---
+title: "The Odyssey"
+author: "Homer"
+year: 2025
+link: https://www.goodreads.com/book/show/1381.The_Odyssey
+cover: the-odyssey.webp
+pages: 541
+aspect: 0.646
+color: "#e57f24"
+class: "Intro to Greek Civilization"
+articles:
+  - title: "Why the Odyssey Keeps Defeating Filmmakers"
+    author: "David Denby"
+    date: "21 June 2026"
+    link: https://www.newyorker.com/magazine/2026/06/29/why-the-odyssey-keeps-defeating-filmmakers
+    reader: 01kvztxgmk24125vzc5xjben4k
+  - title: "If you can bear to hear the truth you’ve spoken/ twisted by knaves to make a trap for fools…"
+    author: "Emily Wilson"
+    date: "25 July 2026"
+    link: https://emily613.substack.com/p/if-you-can-bear-to-hear-the-truth
+    reader: 01kydf6ajpypv33nnnrxenmwev
+  - title: "The Odyssey Belongs to All of Us"
+    author: "Charles Taylor"
+    date: "14 August 2026"
+    link: https://dissentmagazine.org/online_articles/christopher-nolan-odyssey-review/
+    reader: 01m0atytns9xg1egek9zzszznx
+# The passage goes below the dashes, as plain text.
+---

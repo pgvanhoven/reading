@@ -1,0 +1,13 @@
+---
+title: "The Romance of the Rose"
+author: "Guillaume de Lorris and Jean de Meun"
+year: 2025
+link: https://www.goodreads.com/book/show/6483845-the-romance-of-the-rose
+cover: romance-of-the-rose.webp
+pages: 384
+aspect: 0.658
+color: "#4d7ca8"
+surname: "Guillaume de Lorris"
+class: "Grail, Rose, Dante"
+# The passage goes below the dashes, as plain text.
+---

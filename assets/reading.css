@@ -271,10 +271,10 @@ nav [aria-pressed=true]::before {
 }
 .byline, #notes { overflow-wrap: anywhere; }
 .byline h2 { font-size: calc(clamp(1.2rem, 1.65vw, 1.7rem) - var(--type-reduction)); line-height: 1.2; letter-spacing: calc(var(--tracking) - .02em); text-wrap: pretty; }
-.byline h2 a::after { content: " ↗"; color: var(--muted); font-size: .6em; vertical-align: .25em; }
+.byline h2 a::after { content: "\a0↗"; color: var(--muted); font-size: .6em; vertical-align: .25em; }
 #author { margin-top: .45rem; font-size: calc(.97rem - var(--type-reduction)); color: var(--muted); }
-#class { margin-top: .45rem; font-size: var(--label-size); color: var(--muted); }
-#class .sticker { display: inline-block; width: 1.55em; height: 1.2em; margin-right: .5em; vertical-align: -.22em; }
+#class { display: flex; gap: .5em; margin-top: .5rem; font-size: var(--label-size); line-height: 1.4; color: var(--muted); }
+#class .sticker { flex: none; width: 1.55em; height: 1.2em; margin-top: .1em; }
 .browse { display: flex; gap: .65rem; align-items: center; margin: .7rem 0 .9rem -.5rem; color: var(--muted); font-size: calc(.82rem - var(--type-reduction)); }
 .browse button { width: 2rem; height: 2.35rem; font-size: calc(1.12rem - var(--type-reduction)); }
 #notes { overflow: auto; min-height: 0; scrollbar-width: thin; overscroll-behavior: contain; }

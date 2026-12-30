@@ -1,0 +1,13 @@
+---
+title: "Perceval: The Story of the Grail"
+author: "Chrétien de Troyes"
+year: 2025
+link: https://www.goodreads.com/book/show/1161011.Perceval
+cover: story-of-the-grail.webp
+pages: 320
+aspect: 0.664
+color: "#f3f1ea"
+surname: "Chrétien de Troyes"
+class: "Grail, Rose, Dante"
+# The passage goes below the dashes, as plain text.
+---

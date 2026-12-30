@@ -1,0 +1,12 @@
+---
+title: "Richard III"
+author: "William Shakespeare"
+year: 2026
+link: https://www.goodreads.com/book/show/42060.Richard_III
+cover: richard-iii.webp
+pages: 369
+aspect: 0.61
+color: "#e79a35"
+class: "Law and Shakespeare"
+# The passage goes below the dashes, as plain text.
+---

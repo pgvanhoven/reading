@@ -1,0 +1,18 @@
+---
+title: "Eichmann in Jerusalem"
+author: "Hannah Arendt"
+year: 2025
+link: https://www.goodreads.com/book/show/52090.Eichmann_in_Jerusalem
+cover: eichmann-in-jerusalem.webp
+pages: 312
+aspect: 0.652
+color: "#294066"
+class: "Arendt’s Judgments"
+articles:
+  - title: "Hannah Arendt’s American Education"
+    author: "David Denby"
+    date: "10 August 2026"
+    link: https://www.newyorker.com/magazine/2026/08/17/hannah-arendt-life-of-the-mind-thomas-meyer-book-review-an-admirable-woman-arthur-cohen
+    reader: 01kzq23qa4p2tkmfd4rr61s39j
+# The passage goes below the dashes, as plain text.
+---

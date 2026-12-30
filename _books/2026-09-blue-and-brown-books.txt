@@ -13,6 +13,11 @@ articles:
     date: "16 March 1961"
     link: https://doi.org/10.2307/2023409
     reader: 01k86g8dasbfr1xphthx7j30gh
+  - title: "Anatomy of a Muddle: Wittgenstein and Philosophy"
+    author: "Alexander George"
+    date: "2019"
+    link: https://doi.org/10.1017/9781108151764.002
+    reader: 01k86gax1a8svgmzgtbky32dvj
   - title: "The Puzzle of the Hammer Paragraph: Preliminary Reflections"
     author: "Gregory Carroll"
     date: "5 May 2020"

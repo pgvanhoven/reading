@@ -1,0 +1,12 @@
+---
+title: "Medea"
+author: "Euripides"
+year: 2025
+link: https://www.goodreads.com/book/show/3330328-medea
+cover: medea.webp
+pages: 104
+aspect: 0.648
+color: "#232122"
+class: "Intro to Greek Civilization"
+# The passage goes below the dashes, as plain text.
+---

@@ -1,0 +1,23 @@
+---
+title: "Grounding for the Metaphysics of Morals"
+author: "Immanuel Kant"
+year: 2024
+link: https://www.goodreads.com/book/show/584624.Grounding_for_the_Metaphysics_of_Morals
+cover: grounding-metaphysics-of-morals.webp
+pages: 96
+aspect: 0.666
+color: "#eef1ee"
+class: "Kant and the 19th Century"
+articles:
+  - title: "Morality as a System of Hypothetical Imperatives"
+    author: "Philippa Foot"
+    date: "July 1972"
+    link: https://doi.org/10.2307/2184328
+    reader: 01m35csqzea14vznz99fekgkyd
+  - title: "Kant’s Universal Law Formula Revisited"
+    author: "Sven Nyholm"
+    date: "April 2015"
+    link: https://doi.org/10.1111/meta.12125
+    reader: 01jzraphkrbrkk97d2bzkr5n15
+# The passage goes below the dashes, as plain text.
+---

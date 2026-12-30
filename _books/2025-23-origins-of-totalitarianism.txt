@@ -1,0 +1,23 @@
+---
+title: "The Origins of Totalitarianism"
+author: "Hannah Arendt"
+year: 2025
+link: https://www.goodreads.com/book/show/396931.The_Origins_of_Totalitarianism
+cover: origins-of-totalitarianism.webp
+pages: 527
+aspect: 0.664
+color: "#e8402f"
+class: "Arendt’s Judgments"
+articles:
+  - title: "Arendt and MacIntyre on the Enlightenment’s Failure"
+    author: "Andrew Janiak"
+    date: "1994"
+    link: https://digitalcommons.denison.edu/episteme/vol5/iss1/3/
+    reader: 01jpb3wn4gc5g9wrqma9nshgas
+  - title: "Why Arendt Matters: Revisiting “The Origins of Totalitarianism”"
+    author: "Roger Berkowitz"
+    date: "18 March 2017"
+    link: https://lareviewofbooks.org/article/arendt-matters-revisiting-origins-totalitarianism/
+    reader: 01gqxhtv4mw1drnj398fkz682z
+# The passage goes below the dashes, as plain text.
+---

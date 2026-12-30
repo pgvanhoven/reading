@@ -1,0 +1,12 @@
+---
+title: "Elements of the Philosophy of Right"
+author: "G. W. F. Hegel"
+year: 2024
+link: https://www.goodreads.com/book/show/25248.Elements_of_the_Philosophy_of_Right
+cover: philosophy-of-right.webp
+pages: 569
+aspect: 0.638
+color: "#13549b"
+class: "Kant and the 19th Century"
+# The passage goes below the dashes, as plain text.
+---

@@ -1,0 +1,12 @@
+---
+title: "Henry VI, Part 2"
+author: "William Shakespeare"
+year: 2026
+link: https://www.goodreads.com/book/show/2531760.Henry_VI_Part_2
+cover: henry-vi-part-2.webp
+pages: 318
+aspect: 0.622
+color: "#7f1c40"
+class: "Law and Shakespeare"
+# The passage goes below the dashes, as plain text.
+---

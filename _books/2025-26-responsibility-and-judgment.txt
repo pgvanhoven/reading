@@ -1,0 +1,12 @@
+---
+title: "Responsibility and Judgment"
+author: "Hannah Arendt"
+year: 2025
+link: https://www.goodreads.com/book/show/127228.Responsibility_and_Judgment
+cover: responsibility-and-judgment.webp
+pages: 295
+aspect: 0.65
+color: "#74070f"
+class: "Arendt’s Judgments"
+# The passage goes below the dashes, as plain text.
+---
