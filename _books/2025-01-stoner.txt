@@ -21,4 +21,4 @@ articles:
 # The passage goes below the dashes, as plain text.
 ---
 
-"You must remember what you are what what you have chosen to become, and the significance of what you are doing. There are wars and defeats and victories of the human race that are not military and that are not recorded in the annals of history. Remember that while you're trying to decide what do do."
+"You must remember what you are and what what you have chosen to become, and the significance of what you are doing. There are wars and defeats and victories of the human race that are not military and that are not recorded in the annals of history. Remember that while you're trying to decide what do do."
