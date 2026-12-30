@@ -10,3 +10,5 @@ color: "#d9bb7a"
 ink: "#2b2018"
 # The passage goes below the dashes, as plain text.
 ---
+
+“He had known several men who blew their heads off, and he had pondered it much. It seemed to him it was probably because they could not take enough happiness just from the sky and the moon to carry them over the low feelings that came to all men.”
