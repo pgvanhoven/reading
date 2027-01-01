@@ -15,3 +15,5 @@ articles:
     reader: 01mb7qwgygf5aembeev98nba7t
 # The passage goes below the dashes, as plain text.
 ---
+
+“‘Only you can’t remember to visit the dentist,’ Jonathan said. I’d stood up the dentist the previous day. Darling Jonathan, bless him, was wanting it to be known that he was the one who was party to my domestic habits. That he was the one who knew the colour of my toothbrush. There was credit to be got from knowing me.”
