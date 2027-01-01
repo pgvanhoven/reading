@@ -7,5 +7,11 @@ cover: collected-poems.webp
 pages: 218
 aspect: 0.666
 color: "#33302f"
+articles:
+  - title: "A Lethal Fall"
+    author: "Barbara Everett"
+    date: "11 May 2006"
+    link: https://www.lrb.co.uk/the-paper/v28/n09/barbara-everett/a-lethal-fall
+    reader: 01mb9mne54f1ct7pfwcs5fz69k
 # The passage goes below the dashes, as plain text.
 ---
