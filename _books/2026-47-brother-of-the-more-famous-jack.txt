@@ -12,6 +12,6 @@ articles:
     author: "Liesl Schillinger"
     date: "2 December 2026"
     link: https://books.washingtonmonthly.com/article/at-last-a-woman-on-paper
-    reader: 01m8wa6dfef764xky2ej5bx28r
+    reader: 01mb7qwgygf5aembeev98nba7t
 # The passage goes below the dashes, as plain text.
 ---
