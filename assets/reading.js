@@ -66,7 +66,7 @@ const places = [
     { stack:true, align:'end', books:[['my-struggle-1',12,84],['if-on-a-winters-night',9,82],['calculation-of-volume-1',8,81],['by-night-in-chile',7,80],['metamorphosis',8,74]] }
   ],
   [
-    { books:[['the-last-samurai',13,87],['remains-of-the-day',9,79],['music-against-the-night',10,88]] },
+    { books:[['the-last-samurai',13,87],['remains-of-the-day',9,79],['brother-of-the-more-famous-jack',10,86],['music-against-the-night',10,88]] },
     { angle:-26, books:[['transcription',7,82]] }
   ],
   // Pierce Brown, Robert Jordan, Simmons and Islington

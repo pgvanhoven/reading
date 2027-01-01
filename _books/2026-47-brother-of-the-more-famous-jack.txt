@@ -1,0 +1,17 @@
+---
+title: "Brother of the More Famous Jack"
+author: "Barbara Trapido"
+year: 2026
+link: https://www.goodreads.com/book/show/246282890-brother-of-the-more-famous-jack
+cover: brother-of-the-more-famous-jack.webp
+pages: 288
+aspect: 0.626
+color: "#eaa7a8"
+articles:
+  - title: "At Last, a Woman on Paper"
+    author: "Liesl Schillinger"
+    date: "2 December 2026"
+    link: https://books.washingtonmonthly.com/article/at-last-a-woman-on-paper
+    reader: 01m8wa6dfef764xky2ej5bx28r
+# The passage goes below the dashes, as plain text.
+---
